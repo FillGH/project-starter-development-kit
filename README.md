@@ -1,6 +1,6 @@
 # Project Starter Development Kit
 
-> **v0.3 — Practical Learning from Android Projects**
+> **v0.4 — Lean Engineering & Operational Readiness**
 
 A lightweight, risk-based starter for engineering and software projects. It is designed to be reusable across web apps, dashboards, automations, AlgoTrade systems, industrial tools, scripts, and other technical projects without forcing heavyweight process onto small work.
 
@@ -17,7 +17,7 @@ DEFINE → DESIGN → BUILD → VERIFY → OPERATE → LEARN
 ```
 
 ### DEFINE
-Understand the problem, desired outcome, users, constraints, assumptions, and consequences of failure. A valid outcome may be **DO NOT BUILD** when a simpler solution is better.
+Understand the problem, desired outcome, users, constraints, assumptions, and consequences of failure. Identify material target-environment, deployment and handover constraints before costly design choices. A valid outcome may be **DO NOT BUILD** when a simpler solution is better.
 
 ### DESIGN
 Choose scope, trade-offs, solution approach, risks, and acceptance criteria. Use a prototype, mock-up, pseudo-code, simulation, or other concrete preview when it helps resolve uncertainty before expensive implementation.
@@ -35,7 +35,7 @@ The goal is **not pixel-perfect design before coding**. The goal is to avoid pay
 
 This is a context-specific design technique, not a mandatory phase for non-UI projects.
 
-When persistent data matters, briefly decide who owns it, where it is stored, what delete/uninstall does, and whether backup/restore is needed. Do not require a data matrix for projects without meaningful data-loss risk.
+When persistent data matters, decide its authoritative source, ownership, storage, preservation during changes and recovery needs. Address domain boundaries and duplicate/concurrent operations where consequential. Do not require a data matrix for projects without meaningful data-loss risk.
 
 ### BUILD
 Implement the agreed baseline using the simplest sufficient solution. Avoid speculative features, unnecessary abstractions, and infrastructure without a demonstrated need.
@@ -47,13 +47,13 @@ An early prototype is not production evidence. Final verification must cover the
 ### VERIFY
 Use evidence to show that the solution satisfies the acceptance criteria. Evidence may include manual tests, automated tests, backtests, field tests, smoke tests, or user acceptance depending on the project.
 
-A successful build/CI run is not proof of correct behavior on the target device or environment. Report material checks honestly as **PASS / FAIL / NOT TESTED (including owner-deferred) / OUT OF SCOPE**, with concise evidence or reason. An unrun check must never be counted as a pass.
+A successful build/CI run is not proof of correct behavior on the target device or environment. Report material checks honestly as **PASS / FAIL / NOT TESTED (including owner-deferred) / OUT OF SCOPE**, with concise evidence or reason. An unrun check must never be counted as a pass. Select checks by actual change impact; reuse applicable evidence without bypassing required gates or acceptance authorities.
 
 ### OPERATE
-Consider real-world use: ownership, failure detection, fallback, recovery, backup, maintenance, and support only to the level justified by risk.
+Consider real-world use: ownership, installation/startup, failure detection, fallback, recovery, backup, maintenance, and support only to the level justified by risk. For delivered artifacts, preserve the exact verified candidate and arrange trusted delivery and retention for supported use/rollback. Promote it without needless rebuilds when compatible.
 
 ### LEARN
-Check whether the solution actually improved the original problem. Capture lessons that are likely to be useful again. Once an accepted release is closed, avoid adding features indefinitely: consider a new baseline/version, keep the README current, and archive obsolete supporting material only if useful.
+Check whether the solution actually improved the original problem. Capture lessons and triage actual feedback rather than adding features indefinitely. Development closure can precede operational acceptance or formal release; record any outstanding obligations and do not infer permission to operate or release. Escalate serious operational risks promptly; approve a new baseline when a change is justified.
 
 ## Core files
 
@@ -72,7 +72,7 @@ Before implementation, there should be enough clarity on:
 
 - Problem and desired outcome
 - Scope and out of scope
-- Important constraints and assumptions
+- Important constraints and assumptions, including target context where it affects design
 - Chosen design direction
 - Acceptance criteria
 - Material risks
@@ -88,8 +88,10 @@ Before real use, confirm that:
 - Material risks are handled appropriately
 - The target environment works
 - Recovery/fallback exists when the risk justifies it
-- The owner/user accepts the result
-- Any meaningful unverified/deferred checks and residual risks are visible to the owner, not presented as passed tests
+- The owner/user accepts the result, with applicable IT/data/security authorization
+- Any meaningful unverified/deferred checks and residual risks are visible to the responsible authorities, not presented as passed tests
+
+Required gates and criteria must pass before the applicable release or real-use authorization; development closure, CI or installation alone does not satisfy them. Only genuinely non-blocking follow-up may be deferred for that release.
 
 ## Risk-based controls
 
@@ -125,6 +127,8 @@ A review finding is a recommendation, not an automatic requirement. Every action
 8. Add controls only when risk or complexity justifies them.
 9. After real use, capture useful lessons and refine the next project rather than adding process automatically.
 
+Existing projects may retain their accepted template/baseline; adopt v0.4 guidance selectively through approved changes. No migration is required.
+
 ## Reusable bootstrap prompt
 
 Use a short bootstrap prompt instead of copying the process rules into every ChatGPT conversation. The repository remains the source of truth.
@@ -147,17 +151,12 @@ Before proceeding:
 8. If chat instructions conflict with the repository baseline, surface the conflict before changing the baseline.
 ```
 
-## What changed in v0.3
+## What changed in v0.4
 
-Two completed Android projects (Body Progress V1.0 and Personal Utilities V1.5a) reinforced a few broadly reusable lessons:
+Lessons from delivered internal applications refine early target context, operator handover, change-impact verification, artifact retention, data reliability and separate closure/release decisions. The v0.3 lessons from Android projects on real-device usability, early interaction design and persistent data remain applicable.
 
-- Exercise relevant real-device UI states early, rather than trusting layout previews alone.
-- Consider data ownership and delete/uninstall/recovery behavior only when persistent data warrants it.
-- Separate build/CI evidence from target-environment evidence, and label deferred tests honestly.
-- Close an accepted release deliberately; keep current documentation accurate and put new features in a future baseline when appropriate.
-
-**Unchanged:** The six-stage lifecycle, three core files, two decision gates, optional risk-based controls, and `FIX / DEFER / REJECT` review policy. No mandatory Android stack, checklist, CI workflow, signing system, or additional file was introduced.
+**Unchanged:** Six lifecycle stages, three core files, two default decision gates, optional risk-based controls, `FIX / DEFER / REJECT` review policy, and technology independence. No mandatory migration, classification matrix, CI workflow or additional file.
 
 ## Pilot rule
 
-This kit is still being refined through real projects. Treat **v0.3** as a pilot revision and promote additional rules only when repeated experience or high-severity evidence shows that they consistently prevent real problems or create clear value.
+This kit is still being refined through real projects. Treat **v0.4** as a pilot revision and promote additional rules only when repeated experience or high-severity evidence shows that they consistently prevent real problems or create clear value.

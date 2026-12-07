@@ -1,6 +1,6 @@
 # Agent and Developer Working Rules
 
-> **Project Starter Development Kit template revision: v0.3**
+> **Project Starter Development Kit template revision: v0.4**
 
 This repository follows a lightweight, risk-based engineering process.
 
@@ -12,7 +12,7 @@ This repository follows a lightweight, risk-based engineering process.
 - Do not expand scope without explicit human approval.
 - Do not silently reinterpret requirements to make implementation easier.
 - If the code, an issue, a review comment, or an AI suggestion conflicts with `PROJECT.md`, stop and surface the conflict rather than choosing silently.
-- Human product and engineering decisions override AI recommendations.
+- Human product and engineering decisions override AI recommendations. Do not infer authorization for real-data use, merge, release or production changes from development approval or closure; obtain explicit approval from the applicable authorities.
 
 ## 2. Prefer the simplest sufficient solution
 
@@ -29,7 +29,7 @@ GitHub Issues, branches, pull requests, Codex review, automated tests, CI/CD, mo
 
 Add a control when the project's risk, complexity, collaboration needs, or repeated verification cost makes it valuable.
 
-Do not create process solely because a tool or template makes it available.
+Do not create process solely because a tool or template makes it available. Eliminate redundant controls, combine overlapping checks and simplify operator steps when the remaining evidence and controls still address the material risk. Do not remove required controls or independent authority to reduce effort.
 
 ## 4. Refine feedback-sensitive design before expensive integration
 
@@ -58,7 +58,7 @@ Before substantial implementation, confirm that `PROJECT.md` provides enough cla
 
 - the problem and desired outcome;
 - scope and out of scope;
-- material constraints and assumptions;
+- material constraints and assumptions, including target platform/runtime, access/security, deployment and operator constraints that affect the chosen design;
 - the chosen design direction;
 - acceptance criteria;
 - material risks; and
@@ -68,7 +68,7 @@ Perfect documentation is not required. Avoid implementing from unresolved guesse
 
 ## 6. Build from the accepted baseline
 
-- Implement the simplest sufficient accepted baseline.
+- Implement the simplest sufficient accepted baseline. Clarify domain concepts, units, authoritative data and boundaries when they affect correctness; prevent harmful duplicate execution and conflicting concurrent changes where relevant.
 - Build in reviewable increments when that materially reduces rework or improves feedback.
 - Do not reopen an accepted UI/UX baseline without a concrete requirement, usability finding, or implementation constraint.
 - Distinguish fundamental interaction changes from ordinary polish; spacing, minor wording, styling, and visual polish do not automatically invalidate the accepted baseline.
@@ -77,12 +77,13 @@ Perfect documentation is not required. Avoid implementing from unresolved guesse
 ## 7. Verify against evidence
 
 - Verification must map back to acceptance criteria and material risks.
-- Use the lightest verification method that provides credible evidence.
+- Use the lightest verification method that provides credible evidence of intended observable behavior, not just implementation details. Combine related checks and reuse evidence only when candidate identity, configuration, environment, data conditions and risk scope remain applicable; preserve required target checks and independent acceptance authorities.
 - Manual testing is acceptable when it is reliable and proportionate.
 - Automate tests when logic, regression risk, repeated execution, money, important data, production impact, or similar consequences justify it.
 - Passing compilation or a successful deployment is not by itself evidence that the project outcome is correct.
 - Where device, browser, permissions, storage, camera, or similar runtime behavior matters, distinguish build/CI verification from owner/target-environment smoke tests.
 - Report material checks as **PASS / FAIL / NOT TESTED (including owner-deferred) / OUT OF SCOPE** with actual evidence or reason. Never manufacture a pass or silently treat a deferred check as passing.
+- On failure, preserve evidence, isolate/reproduce and distinguish product, environment, test harness or data causes before fixing the demonstrated cause and rerunning affected checks. Do not weaken acceptance criteria or bypass observable behavior merely to obtain a pass.
 
 ## 8. Review policy
 
@@ -121,6 +122,8 @@ When a material requirement changes:
 
 Do not allow the implementation to become the only record of a changed requirement.
 
+Select verification from actual change impact, including CI triggers and shipped content: record/docs-only edits normally need a diff or documentation check; packaging/CI changes need affected build/package checks; runtime changes need targeted acceptance and regression. Escalate checks for material risk or mixed effects regardless of the label. Do not rebuild or reinstall an unchanged artifact solely for administrative changes.
+
 ## 10. Release responsibly
 
 A release should satisfy the Ready to Release gate in `PROJECT.md` at a rigor level proportionate to risk.
@@ -132,12 +135,14 @@ Consider, where relevant:
 - user/owner acceptance;
 - rollback or fallback;
 - data backup/recovery;
-- operational ownership; and
+- operational ownership and operator workflow (installation, startup/restart and maintenance); and
 - failure detection.
 
-Do not add these controls when their cost exceeds the credible consequence they mitigate.
+Do not add optional controls when their cost exceeds the credible consequence they mitigate. Required safety, security, policy and acceptance gates are not optional; unresolved required checks block the applicable authorization. Distinguish reported deployment, verified operational acceptance, development closure and formal release where they differ; record evidence, authorized scope and outstanding obligations.
 
-For projects that retain important user data, clarify data ownership and the expected effects of delete, reset/uninstall, update, and recovery where applicable. Test a restore round trip when backup/recovery is a material acceptance criterion. For installable signed apps, protect signing credentials and verify the release/upgrade identity when continued updates matter; never commit private signing material.
+When delivering a frozen artifact, record exact source/artifact identity and evidence scope; arrange trusted distribution, approved durable retention (including expiry, responsible role and recoverability) and rollback availability as appropriate. Build once and promote the same verified artifact across compatible environments after applicable checks/approvals; changes affecting shipped content or compatibility require a new candidate and proportionate requalification. Never silently replace a frozen artifact.
+
+For projects that retain important user data, clarify authoritative data, ownership/access and effects of delete, reset/uninstall, update/migration and recovery. Preserve existing data, verify software/data compatibility before rollback, and test a restore round trip when backup/recovery is material; avoid destructive or ambiguous recovery. For installable signed apps, protect signing credentials and verify the release/upgrade identity when continued updates matter; never commit private signing material.
 
 ## 11. After release
 
@@ -152,7 +157,7 @@ When useful, observe whether the solution:
 
 Capture reusable lessons, but do not turn a one-off event into a permanent core rule unless repeated experience or high severity justifies it.
 
-Once the owner accepts a release, close that baseline rather than continuing to add unrelated features. Keep user-facing release documentation current; archive obsolete support documents if useful, without rewriting history. Documentation-only maintenance does not itself require rebuilding the released application.
+Close development deliberately on owner decision; keep unresolved operational obligations visible and do not infer release or permission to operate. Triage actual feedback by impact using existing records and FIX / DEFER / REJECT as appropriate; contain serious security/data-loss/recovery/outage risks, notify responsible authorities and preserve evidence promptly. Reproduce defects and approve focused changes or a new baseline when justified. Keep release documentation current without rewriting history.
 
 ## 12. Default decision rule
 
