@@ -1,6 +1,6 @@
 # Project Definition
 
-> **Project Starter Development Kit template revision: v0.3**  
+> **Project Starter Development Kit template revision: v0.4**  
 > This file is the **engineering source of truth** for the project.  
 > Keep it concise. Add detail only when it improves decisions, implementation, verification, or operation.
 
@@ -38,6 +38,8 @@ Record constraints that materially affect the solution.
 
 Examples: environment, network, device, security, platform, budget, time, regulations, available skills, external systems.
 
+Before costly architecture/integration decisions, resolve material target context: platform/runtime, access and security policy, dependencies/install constraints, operator/maintenance workflow, data location, update and recovery needs. Record only relevant constraints; surface unresolved blockers before committing to the affected design.
+
 - [Constraint 1]
 - [Constraint 2]
 
@@ -69,7 +71,7 @@ Include only what is useful, for example:
 
 - User/process flow
 - System components
-- Data flow
+- Data flow, domain concepts/units and system boundaries when material
 - Trading logic
 - Interfaces/integrations
 - Key technical choices
@@ -101,7 +103,7 @@ If integration is genuinely required to resolve a material UI/UX uncertainty, do
 
 ### Data lifecycle — only when persistent data matters
 
-Briefly capture the storage/ownership of important data, what happens on delete/uninstall/reset, and whether backup/restore or migration is required. Delete this subsection if data-loss risk is immaterial. No formal matrix is required.
+Briefly capture authoritative data source, ownership/access, storage, delete/uninstall/reset behavior, preservation during update/migration, backup/restore and software/data rollback compatibility as applicable. Address duplicate operations and concurrent changes where consequential. Delete this subsection if data-loss risk is immaterial. No formal matrix is required.
 
 **Relevant data and lifecycle decisions:** [ ]
 
@@ -132,7 +134,7 @@ Acceptance criteria define what evidence is required to consider the baseline co
 - **AC1:** [Given/when/then or clear pass/fail criterion]
 - **AC2:** [Criterion]
 
-Verification may be manual or automated depending on risk and value. For material checks, distinguish **PASS / FAIL / NOT TESTED (including owner-deferred) / OUT OF SCOPE** and keep short evidence or rationale. A build pass does not substitute for target-environment verification.
+Verification may be manual or automated depending on risk and value. For material checks, distinguish **PASS / FAIL / NOT TESTED (including owner-deferred) / OUT OF SCOPE** and keep short evidence or rationale tied to the tested baseline and relevant conditions. A build pass does not substitute for target-environment verification. Identify required acceptance criteria and responsible authorities where they differ; outstanding required checks block the applicable release or real-use authorization.
 
 ## 10. Important Risks
 
@@ -146,7 +148,7 @@ Delete the table if the project has no material risks worth tracking.
 
 ## 11. Definition of Done
 
-The current baseline is done when:
+The current baseline is ready for release when:
 
 - [ ] Acceptance criteria pass.
 - [ ] No known critical defect remains.
@@ -154,20 +156,24 @@ The current baseline is done when:
 - [ ] The solution works in its intended environment, with real-device or field evidence when relevant.
 - [ ] Material unverified/deferred checks are explicitly assessed rather than counted as passes.
 - [ ] Recovery/fallback is defined where the consequence of failure justifies it.
-- [ ] The owner/user accepts the result.
+- [ ] The owner/user and applicable IT/data/security authorities accept the result.
 
-Add or remove items when the project context justifies it.
+Add or remove items when the project context justifies it, subject to applicable requirements and explicit approval. Development closure is a separate decision and must not imply release or real-use authorization.
 
 ## 12. Current Baseline
 
 **Baseline:** v0.1  
 **Status:** Draft / Ready to Build / Building / Verifying / Ready to Release / Operating / Closed
 
+When statuses materially differ, distinguish engineering acceptance, deployment (reported/verified), development closure, operational acceptance and formal release. Record authority, evidence, outstanding required gates, authorized use scope and follow-up; do not infer a pass or permission from closure.
+
 Summarize exactly what this baseline intends to deliver:
 
 > [Baseline summary]
 
 A baseline may change. Changes must be visible and deliberate rather than silently changing requirements during implementation.
+
+**Candidate/artifact and handover — when applicable:** Record exact source and delivered artifact identity, verification scope, trusted delivery, approved storage/retention (including expiry and recoverability), operator/maintenance ownership, and promotion/update/rollback conditions. Reuse the frozen artifact only where compatible; do not overwrite it. Record material operational follow-up and feedback decisions here or link to existing records.
 
 ## 13. Important Decisions
 
@@ -195,7 +201,7 @@ Implementation may start when there is enough clarity to avoid coding from guess
 
 - [ ] Problem and desired outcome are understood.
 - [ ] Scope and out of scope are clear enough.
-- [ ] Material constraints and assumptions are known.
+- [ ] Material constraints and assumptions are known, including target context that affects design.
 - [ ] Design direction is sufficient for implementation.
 - [ ] Acceptance criteria exist.
 - [ ] Material risks have been considered.
@@ -211,7 +217,9 @@ Release may proceed when:
 - [ ] The target environment has been verified independently of compile/CI where runtime behavior matters.
 - [ ] Material deferred or unverified tests and residual risks are visible to the owner.
 - [ ] Recovery/fallback exists where justified by risk.
-- [ ] The owner/user accepts the result.
+- [ ] The owner/user and applicable IT/data/security authorities accept the result.
+
+Unmet required criteria or mandatory gates block the applicable authorization. Only non-blocking follow-up may be deferred with the responsible authority's approval; never waive applicable safety/security/policy requirements or relabel an untested check as PASS. Development closure alone is not a release decision.
 
 ---
 
