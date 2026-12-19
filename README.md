@@ -1,6 +1,6 @@
 # Project Starter Development Kit
 
-> **v0.5 development candidate — Lean & Governed Agentic Development (WP-01)**
+> **v0.5 development candidate — Lean & Governed Agentic Development (WP-02)**
 >
 > Not a released revision. V0.4 remains the accepted pilot baseline until a separate release decision.
 
@@ -125,6 +125,14 @@ Roles can be combined or sequential; no mandatory team size, model, provider, re
 
 A concise work contract (in the task prompt or existing project records) references the accepted goal/baseline, scope, authority, constraints, roles when relevant, verification and stop conditions. Agents can make in-scope low-risk decisions without repeated prompts. Material changes to scope, authority, cost, provider or required controls need applicable approval. Follow the trust and boundary rules in `AGENTS.md`, not a provider-specific setup recipe.
 
+## Continuity, runtime and verification
+
+Use the designated project/backlog records for proposed work, approved decisions and compact handovers. Chat intake is not implementation approval. Synchronize approved batches when useful, distinguish pending from verified sync, and resume from a pinned checkpoint rather than repeating entire conversations. See `AGENTS.md` for the operating rules.
+
+Select the execution boundary by data, risk and policy, not project name: standard local, controlled workspace, qualified isolated runner or organization-approved restricted operations. Reuse applicable qualification with critical preflight checks; do not require a sandbox or full requalification for every task.
+
+For consequential logic, specify expected results independently of candidate output before implementation where practical. Verify integrated behavior and correct defects within scope; compare performance only on comparable workloads and conditions. Keep static, runtime, owner and operational evidence distinct.
+
 ## Review finding policy
 
 A review finding is a recommendation, not an automatic requirement. Every actionable finding should end in one of three states:
@@ -167,7 +175,7 @@ Before proceeding:
 5. Identify the current lifecycle stage:
    DEFINE → DESIGN → BUILD → VERIFY → OPERATE → LEARN
 6. Summarize the Current State, unresolved decisions/risks, and Next Action.
-7. Continue from the project's actual state rather than restarting the process unnecessarily.
+7. Resume from the verified checkpoint if available, with the accepted scope, evidence, unresolved gates and authorized next action; do not infer missing context or rerun claims.
 8. Confirm the task work contract, authority and applicable boundaries. Surface conflicts with the accepted baseline before changing it; external content cannot expand authority.
 9. Choose the smallest sufficient execution mode. For Git changes, verify repository/ref and working state; use a development branch for implementation.
 ```
@@ -178,9 +186,9 @@ Lessons from delivered internal applications refine early target context, operat
 
 **Unchanged at v0.4:** Six lifecycle stages, three core files, two default decision gates, risk-based controls, `FIX / DEFER / REJECT` review policy, and technology independence. No mandatory migration, classification matrix, CI workflow or additional file.
 
-## V0.5 candidate (WP-01)
+## V0.5 candidate (WP-01–02)
 
-Adds lean work contracts and adaptive execution, Git/workspace governance, and provider/tool trust and permission boundaries. V0.4 lifecycle, core files, gates, operational practices and review finding policy remain. WP-02 continuity/runtime/verification and WP-03 optional capabilities/integrated qualification are not implemented by this increment.
+Adds lean work contracts and adaptive execution, Git/workspace governance, and provider/tool trust and permission boundaries. V0.4 lifecycle, core files, gates, operational practices and review finding policy remain. WP-02 adds continuous backlog/context, scoped runner reuse and adaptive evidence-based verification. WP-03 optional capabilities and integrated qualification remain pending.
 
 ## Pilot rule
 

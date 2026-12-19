@@ -1,6 +1,6 @@
 # Project Definition
 
-> **Project Starter Development Kit template revision: v0.5 development candidate (WP-01; not released)**  
+> **Project Starter Development Kit template revision: v0.5 development candidate (WP-02; not released)**  
 > This file is the **engineering source of truth** for the project.  
 > Keep it concise. Add detail only when it improves decisions, implementation, verification, or operation.
 
@@ -44,6 +44,8 @@ Before costly architecture/integration decisions, resolve material target contex
 - [Constraint 2]
 
 **Material authority and trust constraints — when applicable:** specify approved data classes/destinations, AI provider and exact model/variant or explicitly authorized alternatives, tool/skill/plugin/MCP and agent permissions, required enforcement, and relevant versions/configuration. Record unknowns and restrictions before protected processing; no provider or permission substitution by inference. Reference policy/approved records; do not copy credentials or sensitive material here.
+
+**Execution boundary — when material:** reference the selected runner/profile, approved scope and data, runtime/dependency/configuration identity, required capability and denial evidence, preflight/requalification triggers, approved evidence transfer and known limitations/residual-risk decision. Use existing records; no runner manifest required for ordinary low-risk work.
 
 ## 5. Assumptions / Unknowns
 
@@ -138,7 +140,7 @@ Acceptance criteria define what evidence is required to consider the baseline co
 - **AC1:** [Given/when/then or clear pass/fail criterion]
 - **AC2:** [Criterion]
 
-Verification may be manual or automated depending on risk and value. For material checks, distinguish **PASS / FAIL / BLOCKED / NOT TESTED (including owner-deferred) / OUT OF SCOPE** and keep short evidence or rationale tied to the tested baseline and relevant conditions. A build pass does not substitute for target-environment verification. Identify required acceptance criteria and responsible authorities where they differ; outstanding required checks block the applicable release or real-use authorization.
+Verification may be manual or automated depending on risk and value. For material checks, distinguish **PASS / FAIL / BLOCKED / NOT TESTED (including owner-deferred) / OUT OF SCOPE** and keep short evidence or rationale tied to the tested baseline and relevant conditions. For consequential logic, record or reference independently derived expected results (oracle), their inputs and approval where relevant. Preserve original failure evidence and regression results; record workload and comparison conditions if performance matters. Distinguish static, runtime, regression, owner, governance, integration and operational acceptance. A build pass does not substitute for target-environment verification. Identify required acceptance criteria and responsible authorities where they differ; outstanding required checks block the applicable release or real-use authorization.
 
 ## 10. Important Risks
 
@@ -180,6 +182,8 @@ A baseline may change. Changes must be visible and deliberate rather than silent
 **Git / collaboration — when applicable:** record or reference expected repository/target, approved base/ref, development branch, scoped writers and integration owner, pre/postflight evidence, authorized commit/push/integration/merge boundaries and unresolved checks. Parallel writers need separate writable directories and refs; keep a consistent review snapshot. See `AGENTS.md` for rules; no extra worktree or record for read-only work.
 
 **Candidate/artifact and handover — when applicable:** Record exact source and delivered artifact identity, verification scope, trusted delivery, approved storage/retention (including expiry and recoverability), operator/maintenance ownership, and promotion/update/rollback conditions. Reuse the frozen artifact only where compatible; do not overwrite it. Record material operational follow-up and feedback decisions here or link to existing records.
+
+**Continuity checkpoint — when useful:** reference authoritative backlog/location and stable IDs, pending vs verified sync, accepted scope/base and current candidate, completed/pending work and checks, unresolved gates, authorized next action, and evidence/decision locations. Use existing records or a concise handover; verify before resuming and mark unknowns. No extra required file or fixed sync cadence.
 
 ## 13. Important Decisions
 
