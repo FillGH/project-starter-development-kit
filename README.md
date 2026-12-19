@@ -1,6 +1,9 @@
 # Project Starter Development Kit
 
-> **v0.4 — Lean Engineering & Operational Readiness**
+> **v0.5 — Lean & Governed Agentic Development**
+>
+> [Release notes and qualification limits](https://github.com/FillGH/project-starter-development-kit/blob/v0.5/docs/V0.5-RELEASE.md) · [V0.4 rollback reference](https://github.com/FillGH/project-starter-development-kit/tree/2ceab5bb4e171f65d71f34d4c0bc82a7e6e2d882)
+> Existing projects retain their accepted versions until their owners approve a migration.
 
 A lightweight, risk-based starter for engineering and software projects. It is designed to be reusable across web apps, dashboards, automations, AlgoTrade systems, industrial tools, scripts, and other technical projects without forcing heavyweight process onto small work.
 
@@ -17,43 +20,22 @@ DEFINE → DESIGN → BUILD → VERIFY → OPERATE → LEARN
 ```
 
 ### DEFINE
-Understand the problem, desired outcome, users, constraints, assumptions, and consequences of failure. Identify material target-environment, deployment and handover constraints before costly design choices. A valid outcome may be **DO NOT BUILD** when a simpler solution is better.
+Understand the problem, outcome, users, constraints, assumptions and consequences. Resolve material target-environment and handover constraints early; **DO NOT BUILD** is valid.
 
 ### DESIGN
-Choose scope, trade-offs, solution approach, risks, and acceptance criteria. Use a prototype, mock-up, pseudo-code, simulation, or other concrete preview when it helps resolve uncertainty before expensive implementation.
-
-For **user-facing web apps or other UI-heavy products**, UI/UX refinement belongs in DESIGN by default when late interface changes would cause meaningful rework:
-
-1. Build a lightweight working prototype or preview using representative mock data.
-2. Walk through important flows and realistic states (for example, empty content, keyboard open, long content, and Back navigation when relevant).
-3. Refine information hierarchy, layout, wording, actions, navigation, and responsive behavior on representative target devices/viewports.
-4. Resolve material UI/UX decisions with the owner/user.
-5. Record the accepted interaction/UI baseline in `PROJECT.md` or link to the accepted prototype.
-6. Only then begin substantial backend, database, authentication, infrastructure, or deployment integration unless that integration is itself required to resolve a material design uncertainty.
-
-The goal is **not pixel-perfect design before coding**. The goal is to avoid paying integration cost while the fundamental interaction model is still changing.
-
-This is a context-specific design technique, not a mandatory phase for non-UI projects.
-
-When persistent data matters, decide its authoritative source, ownership, storage, preservation during changes and recovery needs. Address domain boundaries and duplicate/concurrent operations where consequential. Do not require a data matrix for projects without meaningful data-loss risk.
+Choose scope, design, risks and observable acceptance criteria. For feedback-sensitive UI, refine a representative prototype and obtain an accepted interaction baseline before costly integration; integrate earlier only to resolve real uncertainty. Clarify persistent data ownership, lifecycle and recovery when material. See PROJECT §7 and AGENTS §4.
 
 ### BUILD
-Implement the agreed baseline using the simplest sufficient solution. Avoid speculative features, unnecessary abstractions, and infrastructure without a demonstrated need.
-
-Build in reviewable increments when that reduces rework. For UI-heavy products, implement from the accepted interaction baseline and do not reopen fundamental UI/UX decisions without a concrete requirement, usability finding, or implementation constraint.
-
-An early prototype is not production evidence. Final verification must cover the intended integrated behavior and target environment where those materially affect correctness.
+Implement the simplest accepted baseline in reviewable increments when useful; protect prior behavior and baseline. Prototypes are not production evidence.
 
 ### VERIFY
-Use evidence to show that the solution satisfies the acceptance criteria. Evidence may include manual tests, automated tests, backtests, field tests, smoke tests, or user acceptance depending on the project.
-
-A successful build/CI run is not proof of correct behavior on the target device or environment. Report material checks honestly as **PASS / FAIL / NOT TESTED (including owner-deferred) / OUT OF SCOPE**, with concise evidence or reason. An unrun check must never be counted as a pass. Select checks by actual change impact; reuse applicable evidence without bypassing required gates or acceptance authorities.
+Match evidence to acceptance criteria and material risk. Follow AGENTS §7: distinguish PASS / FAIL / BLOCKED / NOT TESTED / OUT OF SCOPE. A build or installation pass is not proof of intended runtime behavior.
 
 ### OPERATE
-Consider real-world use: ownership, installation/startup, failure detection, fallback, recovery, backup, maintenance, and support only to the level justified by risk. For delivered artifacts, preserve the exact verified candidate and arrange trusted delivery and retention for supported use/rollback. Promote it without needless rebuilds when compatible.
+Plan proportionate ownership, installation, fallback, recovery, maintenance and trusted artifact retention; promote the exact verified artifact when compatible.
 
 ### LEARN
-Check whether the solution actually improved the original problem. Capture lessons and triage actual feedback rather than adding features indefinitely. Development closure can precede operational acceptance or formal release; record any outstanding obligations and do not infer permission to operate or release. Escalate serious operational risks promptly; approve a new baseline when a change is justified.
+Triage real feedback and assess outcomes. Development closure is not operational/release acceptance. Escalate material risks, record outstanding obligations and approve changes deliberately.
 
 ## Core files
 
@@ -68,66 +50,44 @@ Add source-code, test, documentation, or operational folders only when the proje
 ## Two decision gates
 
 ### Ready to Build
-Before implementation, there should be enough clarity on:
-
-- Problem and desired outcome
-- Scope and out of scope
-- Important constraints and assumptions, including target context where it affects design
-- Chosen design direction
-- Acceptance criteria
-- Material risks
-- For UI-heavy products where interface decisions drive implementation: an accepted UI/UX interaction baseline refined using a representative prototype/preview
-
-The goal is not perfect documentation. The goal is to avoid coding from guesses or integrating expensive infrastructure while fundamental product interaction is still unsettled.
+Use the checklist in PROJECT.md: sufficient clarity on problem, outcome, in/out scope, constraints, design, evidence, risk, work authority and relevant accepted UI/UX baseline.
 
 ### Ready to Release
-Before real use, confirm that:
-
-- Acceptance criteria pass
-- No known critical defect remains
-- Material risks are handled appropriately
-- The target environment works
-- Recovery/fallback exists when the risk justifies it
-- The owner/user accepts the result, with applicable IT/data/security authorization
-- Any meaningful unverified/deferred checks and residual risks are visible to the responsible authorities, not presented as passed tests
-
-Required gates and criteria must pass before the applicable release or real-use authorization; development closure, CI or installation alone does not satisfy them. Only genuinely non-blocking follow-up may be deferred for that release.
+Use the PROJECT.md checklist: required acceptance and target verification, controlled risks, recovery where justified and responsible authorities' acceptance. Unmet mandatory checks block applicable authorization; only approved non-blocking follow-up may be deferred.
 
 ## Risk-based controls
 
-GitHub Issues, branches, pull requests, Codex review, automated tests, CI/CD, monitoring, backup, runbooks, and security review are **optional controls**, not mandatory ceremony.
+**Mandatory Core Rules** apply where relevant; **Risk-based Controls** become mandatory once triggered by risk or policy; **Optional Capabilities** are selected for value. Use issues, PRs, independent review, tests, CI/CD, monitoring, backup and runbooks only as justified. Git implementation requires a development branch; see AGENTS for the read-only and administrative-record exceptions.
 
-Add them when risk or complexity makes them worthwhile. Examples:
+## Adaptive execution
 
-- Use an **Issue** when work must be tracked beyond the current session, a bug needs follow-up, or a dependency/backlog item must not be lost.
-- Use a **Pull Request** when independent review is valuable, multiple people contribute, or regression risk is meaningful.
-- Use **Codex review** when correctness, regression, data integrity, or relevant security risk justifies an independent review.
-- Use **automated tests** when logic is complex, regression risk is high, or repeated verification makes automation worthwhile.
-- Use **monitoring, backup, or a runbook** when failure, data loss, or handover would have meaningful consequences.
+Choose the smallest sufficient execution mode for the work package:
+
+| Mode | Illustrative team |
+|---|---|
+| Lean | One agent/developer |
+| Standard | Lead + builder |
+| Reviewed | Lead + builder + reviewer |
+| Specialized | Lead + developer + QA + reviewer |
+| Extended | Specialists justified by the work |
+
+Roles may be combined or sequential; no mandatory agent count, vendor/model, controller or reasoning effort. Use a short work contract in the task prompt or existing records (PROJECT §6). Follow AGENTS for authority, provider, trust and workspace boundaries; a worktree is not a sandbox.
+
+## Continuity, runtime and verification
+
+Use designated records for approved backlog batches and resume checkpoints. Choose the smallest authorized execution boundary; qualify/reuse only applicable controls. Specify independent expected results for consequential logic, correct within scope and retain evidence. See AGENTS §§1, 3, 7 for working rules.
+
+## Optional application capabilities
+
+For multi-user applications, consider a visible version/build identity, optional release notes and an accessible feedback channel. Verify the display against the deployed artifact; attribute feedback to that version where practical, avoid confidential or unnecessary personal data, and triage before proposed backlog intake. Reuse an approved existing channel; no mandatory backend or UI. See PROJECT §7 and AGENTS §11.
 
 ## Review finding policy
 
-A review finding is a recommendation, not an automatic requirement. Every actionable finding should end in one of three states:
-
-- **FIX** — relevant to the current baseline and worth correcting now.
-- **DEFER** — valid, but not required for the current baseline.
-- **REJECT** — outside scope, too hypothetical, or adds more complexity than value.
-
-**Zero review findings is not a project KPI.**
+Use FIX / DEFER / REJECT as defined in AGENTS §8. Zero findings is not a project KPI.
 
 ## Starting a new project
 
-1. Create a repository from this template.
-2. Replace this README with project-specific usage information when appropriate.
-3. Complete `PROJECT.md` enough to pass **Ready to Build**.
-4. For UI-heavy web apps/products, prototype and refine the important user flows with representative data before substantial integration.
-5. Keep `AGENTS.md` unless the project has a concrete reason to amend it.
-6. Build the accepted baseline.
-7. Verify the integrated baseline against the acceptance criteria.
-8. Add controls only when risk or complexity justifies them.
-9. After real use, capture useful lessons and refine the next project rather than adding process automatically.
-
-Existing projects may retain their accepted template/baseline; adopt v0.4 guidance selectively through approved changes. No migration is required.
+Create a repository from the template; adapt README to the product, complete PROJECT enough for Ready to Build, keep AGENTS unless change is justified. Build and verify the accepted baseline, then operate, learn and refine proportionately. Existing projects adopt changes only with approval; no migration required.
 
 ## Reusable bootstrap prompt
 
@@ -140,23 +100,24 @@ Repository:
 <owner/repository>
 
 Before proceeding:
-1. Inspect the repository.
-2. Read README.md, PROJECT.md, and AGENTS.md.
-3. Treat PROJECT.md as the Engineering Source of Truth.
-4. Follow AGENTS.md as the working rules.
-5. Identify the current lifecycle stage:
-   DEFINE → DESIGN → BUILD → VERIFY → OPERATE → LEARN
-6. Summarize the Current State, unresolved decisions/risks, and Next Action.
-7. Continue from the project's actual state rather than restarting the process unnecessarily.
-8. If chat instructions conflict with the repository baseline, surface the conflict before changing the baseline.
+1. Inspect the repository and read README.md, PROJECT.md, AGENTS.md.
+2. Use PROJECT.md as the engineering source of truth and AGENTS.md as working rules.
+3. Identify current lifecycle stage, verified baseline/checkpoint, accepted scope, unresolved gates and next action.
+4. Confirm work contract, authority and applicable boundaries; surface conflicts.
+5. Choose smallest sufficient execution mode; follow Git preflight/branch rules where relevant.
+6. Continue from actual project state without inventing missing context or rerun evidence.
 ```
 
 ## What changed in v0.4
 
 Lessons from delivered internal applications refine early target context, operator handover, change-impact verification, artifact retention, data reliability and separate closure/release decisions. The v0.3 lessons from Android projects on real-device usability, early interaction design and persistent data remain applicable.
 
-**Unchanged:** Six lifecycle stages, three core files, two default decision gates, optional risk-based controls, `FIX / DEFER / REJECT` review policy, and technology independence. No mandatory migration, classification matrix, CI workflow or additional file.
+**Unchanged at v0.4:** Six lifecycle stages, three core files, two default decision gates, risk-based controls, `FIX / DEFER / REJECT` review policy, and technology independence. No mandatory migration, classification matrix, CI workflow or additional file.
+
+## What changed in v0.5
+
+Adds adaptive execution/work contracts, Git/workspace and provider governance, continuity, scoped runner reuse, adaptive verification and optional version/feedback guidance. WP-03R1 clarifies how to preserve intake identifiers when synchronizing a backlog.
 
 ## Pilot rule
 
-This kit is still being refined through real projects. Treat **v0.4** as a pilot revision and promote additional rules only when repeated experience or high-severity evidence shows that they consistently prevent real problems or create clear value.
+The synthetic pilot tested specific agent decisions. It establishes neither general superiority nor savings. Technical enforcement and runtime isolation require project-specific evidence where applicable. Promote rules only when repeated experience or high-severity evidence shows value.
