@@ -1,6 +1,6 @@
 # Project Definition
 
-> **Project Starter Development Kit template revision: v0.5 development candidate (WP-02; not released)**  
+> **Project Starter Development Kit template revision: v0.5 development candidate (WP-03; qualification pending; not released)**  
 > This file is the **engineering source of truth** for the project.  
 > Keep it concise. Add detail only when it improves decisions, implementation, verification, or operation.
 
@@ -67,7 +67,7 @@ State assumptions explicitly. Unknowns that could materially change the design s
 
 Do not move an out-of-scope item into the current baseline without an explicit decision.
 
-**Work contract — use the task prompt or existing records; no extra required file.** Reference the approved goal, current baseline, in/out scope and constraints above; state permitted decisions/actions (including Git authority), execution mode and responsibility/file ownership when relevant, acceptance/verification, and stop/escalation conditions. Resolve material uncertainty or obtain authority before affected work. A short low-risk contract can reference existing sections rather than duplicate them.
+**Work contract — use the prompt or existing records, no extra file:** reference goal/base, scope/constraints, permitted decisions/actions (including Git), relevant mode/ownership, acceptance/verification and stop conditions. See AGENTS §1; resolve material uncertainty or authority before affected work.
 
 ## 7. Solution / Design
 
@@ -113,6 +113,10 @@ Briefly capture authoritative data source, ownership/access, storage, delete/uni
 
 **Relevant data and lifecycle decisions:** [ ]
 
+### Optional version and user feedback — when selected
+
+For multi-user apps, choose version/build display source, optional release notes and accessible feedback channel. Reference deployed artifact identity, version attribution where practical, approved data destination, privacy/retention and triage owner. Verify on target, exclude secrets/unnecessary personal data, keep feedback proposed until approved; reuse existing channels if adequate. Delete if not selected.
+
 ### Alternatives / Trade-offs considered
 
 | Option | Benefit | Cost / Risk | Decision |
@@ -140,7 +144,7 @@ Acceptance criteria define what evidence is required to consider the baseline co
 - **AC1:** [Given/when/then or clear pass/fail criterion]
 - **AC2:** [Criterion]
 
-Verification may be manual or automated depending on risk and value. For material checks, distinguish **PASS / FAIL / BLOCKED / NOT TESTED (including owner-deferred) / OUT OF SCOPE** and keep short evidence or rationale tied to the tested baseline and relevant conditions. For consequential logic, record or reference independently derived expected results (oracle), their inputs and approval where relevant. Preserve original failure evidence and regression results; record workload and comparison conditions if performance matters. Distinguish static, runtime, regression, owner, governance, integration and operational acceptance. A build pass does not substitute for target-environment verification. Identify required acceptance criteria and responsible authorities where they differ; outstanding required checks block the applicable release or real-use authorization.
+Record required AC/authority, tested baseline and evidence or rationale per AGENTS §7 (PASS / FAIL / BLOCKED / NOT TESTED / OUT OF SCOPE). Reference independent expected results/inputs for consequential logic, original failures and regression evidence, and comparable workload conditions if material. Unmet required checks block applicable real-use authority.
 
 ## 10. Important Risks
 
@@ -154,17 +158,7 @@ Delete the table if the project has no material risks worth tracking.
 
 ## 11. Definition of Done
 
-The current baseline is ready for release when:
-
-- [ ] Acceptance criteria pass.
-- [ ] No known critical defect remains.
-- [ ] Material risks are handled to an appropriate level.
-- [ ] The solution works in its intended environment, with real-device or field evidence when relevant.
-- [ ] Material unverified/deferred checks are explicitly assessed rather than counted as passes.
-- [ ] Recovery/fallback is defined where the consequence of failure justifies it.
-- [ ] The owner/user and applicable IT/data/security authorities accept the result.
-
-Add or remove items when the project context justifies it, subject to applicable requirements and explicit approval. Development closure is a separate decision and must not imply release or real-use authorization.
+Use the Ready to Release checklist below and any project-specific criteria/authority. Record separate development closure if release or operational gates remain open; it does not authorize real use. Add specific checks only when justified, subject to applicable requirements and approval.
 
 ## 12. Current Baseline
 

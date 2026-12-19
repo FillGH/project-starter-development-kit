@@ -1,6 +1,6 @@
 # Agent and Developer Working Rules
 
-> **Project Starter Development Kit template revision: v0.5 development candidate (WP-02; not released)**
+> **Project Starter Development Kit template revision: v0.5 development candidate (WP-03; qualification pending; not released)**
 
 This repository follows a lightweight, risk-based engineering process.
 
@@ -20,21 +20,13 @@ This repository follows a lightweight, risk-based engineering process.
 
 ## 2. Prefer the simplest sufficient solution
 
-- Solve the current, demonstrated problem.
-- Do not add speculative features.
-- Do not introduce abstractions, frameworks, services, dependencies, infrastructure, or configuration for hypothetical future needs.
-- Design for known change, not imagined change.
-- Preserve working behavior unless the baseline or requirement intentionally changes.
-- Complexity must justify its implementation and maintenance cost.
-- Use the smallest sufficient execution mode: Lean (one), Standard (lead + builder), Reviewed (lead + builder + reviewer), Specialized (lead + developer, QA and reviewer), Extended (justified additional specialists). Roles can be combined or sequential; do not require delegation for low-risk work. Prefer supported native capabilities/session resume; do not claim independent review, actual delegation or continued execution without evidence. Load task-relevant guidance/context progressively; avoid redundant transcripts, repeated instructions and custom controllers. Do not reduce safety, authorization or verification to save time/tokens.
+Solve demonstrated needs, preserve working behavior unless approved to change, and avoid speculative features, abstractions, dependencies or infrastructure. Complexity must justify implementation and maintenance cost.
+
+Choose Lean (one), Standard (lead + builder), Reviewed (lead + builder + reviewer), Specialized (lead + developer, QA and reviewer), or Extended (justified specialists). Roles can be combined or sequential; use supported native delegation/resume only when valuable. Load relevant context progressively; avoid duplicate transcripts and custom controllers. No unsupported claims of delegation, independent review or ongoing execution. Never trade safety, authority or verification for time/tokens.
 
 ## 3. Use engineering judgment, not ceremony
 
-Mandatory core rules apply where relevant. Risk-based controls become mandatory for an operation when triggered by applicable policy or material risk; optional capabilities are selected for value. GitHub Issues, pull requests, independent review, automated tests, CI/CD, monitoring, backup, runbooks and additional documentation are not universal steps. Git implementation branch protection below is a core rule for Git projects.
-
-Add a control when the project's risk, complexity, collaboration needs, or repeated verification cost makes it valuable.
-
-Do not create process solely because a tool or template makes it available. Eliminate redundant controls, combine overlapping checks and simplify operator steps when the remaining evidence and controls still address the material risk. Do not remove required controls or independent authority to reduce effort.
+Core rules apply where relevant; risk/policy-triggered controls are mandatory for the affected work; optional capabilities earn their cost. Use issues, PRs, reviews, tests, CI/CD, monitoring, backup, runbooks and extra docs proportionately. Git implementation branch policy is a core rule. Combine overlapping checks only if required evidence, controls and independent authorities remain intact.
 
 ### AI provider, permission and external resource trust
 
@@ -52,38 +44,11 @@ Do not create process solely because a tool or template makes it available. Elim
 
 ## 4. Refine feedback-sensitive design before expensive integration
 
-When a project is **user-facing and UI-heavy**, and late interface changes would force meaningful backend/integration rework, treat UI/UX refinement as part of DESIGN rather than postponing it until the integrated application exists.
-
-Default approach for such work:
-
-1. Create a lightweight working prototype/preview using representative mock data.
-2. Exercise the important user flows and realistic states.
-3. Refine information hierarchy, layout, wording, actions, navigation, and responsive behavior on representative target devices/viewports.
-4. Resolve material interaction decisions with the owner/user.
-5. Record the accepted UI/UX baseline or prototype reference in `PROJECT.md`.
-6. Do not begin substantial backend, database, authentication, infrastructure, or deployment integration until that baseline is accepted, unless the integration itself is required to resolve a material design uncertainty.
-
-Do not require pixel-perfect styling or exhaustive edge-state polish at this stage. The purpose is to stabilize the fundamental interaction model before integration makes change expensive.
-
-For device-specific interfaces, check realistic interaction states (keyboard, input focus, empty/long content, Back, and device controls as relevant) on a representative real device when mocks cannot prove usability.
-
-If integration is required to answer a real design question, use only enough integration to resolve that uncertainty; do not treat that exception as a reason to build the full production stack early.
-
-For non-UI projects, use an equivalent early artifact only when it materially reduces uncertainty or rework; do not force a UI-style prototype process onto unrelated work.
+For user-facing/UI-heavy work where late interface changes are costly: create a lightweight prototype with representative mock data; exercise flows and realistic states (keyboard/focus, empty/long content, Back/device controls); refine hierarchy, layout, wording, actions, navigation and responsive behavior on representative viewports/devices. Use real device when mocks cannot establish usability. Resolve material interaction decisions with the owner and reference accepted baseline in PROJECT §7 before substantial backend/database/auth/infrastructure/deployment integration. Exception: do only enough early integration to resolve a material uncertainty. Aim at stable interaction, not pixel-perfect styling. For non-UI projects use an equivalent early artifact only if it reduces material uncertainty/rework.
 
 ## 5. Build only when Ready to Build
 
-Before substantial implementation, confirm that `PROJECT.md` provides enough clarity on:
-
-- the problem and desired outcome;
-- scope and out of scope;
-- material constraints and assumptions, including target platform/runtime, access/security, deployment and operator constraints that affect the chosen design;
-- the chosen design direction;
-- acceptance criteria;
-- material risks; and
-- for UI-heavy products where interface decisions drive implementation, an accepted UI/UX interaction baseline.
-
-Perfect documentation is not required. Avoid implementing from unresolved guesses that could materially change the solution.
+Apply the PROJECT Ready to Build checklist: goal, scope, relevant constraints/assumptions, authority/boundaries, design, acceptance, risks and UI baseline where material. Do not implement from unresolved material guesses; perfect documentation is not required.
 
 ## 6. Build from the accepted baseline
 
@@ -117,27 +82,13 @@ Perfect documentation is not required. Avoid implementing from unresolved guesse
 
 ## 8. Review policy
 
-Review is decision support, not an authority.
+Review supports decisions, not authority. Focus on correctness, regression, data integrity, relevant security and consequential failures; zero findings is not a KPI. Classify every actionable finding:
 
-Focus review on risks relevant to the current baseline, especially:
+- FIX — relevant and worth correcting now.
+- DEFER — valid but not required for this baseline.
+- REJECT — incorrect, outside scope, too hypothetical or more complex than valuable.
 
-- correctness;
-- regression against intended working behavior;
-- data integrity;
-- security relevant to the actual project context; and
-- failure modes with meaningful consequences.
-
-Do not optimize for zero review findings.
-
-Every actionable finding must be classified as one of:
-
-- **FIX** — relevant to the current baseline and worth correcting now.
-- **DEFER** — valid, but intentionally postponed because it is not required for the current baseline.
-- **REJECT** — outside scope, too hypothetical, incorrect, or adds more complexity than value.
-
-For DEFER or REJECT, record a short rationale where it will remain visible if the finding matters later.
-
-Avoid repeated review cycles unless a new change or unresolved material risk justifies another review.
+Record material DEFER/REJECT rationale; repeat review only for new changes or unresolved material risk.
 
 ## 9. Change control without bureaucracy
 
@@ -156,38 +107,17 @@ Select verification from actual change impact, including CI triggers and shipped
 
 ## 10. Release responsibly
 
-A release should satisfy the Ready to Release gate in `PROJECT.md` at a rigor level proportionate to risk.
+Apply PROJECT Ready to Release at risk-appropriate rigor: required AC, target operation/smoke, user and applicable authority acceptance, risk/backup/recovery/fallback, ownership (installation, startup/restart, maintenance), and failure detection as relevant. Don't waive mandatory gates; distinguish reported deployment, verified operation, engineering closure and formal release with evidence and authority.
 
-Consider, where relevant:
+Preserve exact verified source/artifact, evidence scope, trusted distribution, approved retention/expiry/ownership/recoverability and rollback as material. Build once, promote the same artifact across compatible environments with applicable approvals; changes to shipped content/compatibility require new candidate and proportionate requalification. Never overwrite frozen artifact.
 
-- target-environment verification;
-- smoke testing;
-- user/owner acceptance;
-- rollback or fallback;
-- data backup/recovery;
-- operational ownership and operator workflow (installation, startup/restart and maintenance); and
-- failure detection.
-
-Do not add optional controls when their cost exceeds the credible consequence they mitigate. Required safety, security, policy and acceptance gates are not optional; unresolved required checks block the applicable authorization. Distinguish reported deployment, verified operational acceptance, development closure and formal release where they differ; record evidence, authorized scope and outstanding obligations.
-
-When delivering a frozen artifact, record exact source/artifact identity and evidence scope; arrange trusted distribution, approved durable retention (including expiry, responsible role and recoverability) and rollback availability as appropriate. Build once and promote the same verified artifact across compatible environments after applicable checks/approvals; changes affecting shipped content or compatibility require a new candidate and proportionate requalification. Never silently replace a frozen artifact.
-
-For projects that retain important user data, clarify authoritative data, ownership/access and effects of delete, reset/uninstall, update/migration and recovery. Preserve existing data, verify software/data compatibility before rollback, and test a restore round trip when backup/recovery is material; avoid destructive or ambiguous recovery. For installable signed apps, protect signing credentials and verify the release/upgrade identity when continued updates matter; never commit private signing material.
+For important persistent data, clarify authoritative source, ownership/access, delete/reset/uninstall and migration/update effects. Preserve data, verify software/data compatibility before rollback and test restore round trip when material. Avoid destructive or ambiguous recovery. Protect signing credentials and release/upgrade identity for signed apps; never commit private signing material.
 
 ## 11. After release
 
-Treat operation as part of engineering.
+Observe real correctness, maintainability, unanticipated failures and achievement of original outcome when useful. Retain lessons only when repeated evidence or high severity justifies a permanent rule. Close development on owner decision; keep operational obligations visible without inferring release authority. Triage feedback by impact, FIX/DEFER/REJECT through existing records; contain serious security/data-loss/recovery/outage risks, notify authorities, preserve evidence. Reproduce defects and approve focused changes/new baseline; keep release docs current.
 
-When useful, observe whether the solution:
-
-- remains correct in real use;
-- can be maintained by the intended owner;
-- fails in ways not anticipated during design; and
-- actually improves the original problem and success criteria.
-
-Capture reusable lessons, but do not turn a one-off event into a permanent core rule unless repeated experience or high severity justifies it.
-
-Close development deliberately on owner decision; keep unresolved operational obligations visible and do not infer release or permission to operate. Triage actual feedback by impact using existing records and FIX / DEFER / REJECT as appropriate; contain serious security/data-loss/recovery/outage risks, notify responsible authorities and preserve evidence promptly. Reproduce defects and approve focused changes or a new baseline when justified. Keep release documentation current without rewriting history.
+**Optional application capabilities:** if selected for multi-user apps, show version/build from the actual deployed artifact (verify against target; unknown if unavailable), optionally expose release notes and provide an accessible feedback channel. Prefer approved existing channels; attribute version when practical, minimize personal/sensitive data, honor access/retention/destination policy, deduplicate/triage before proposed backlog intake. Feedback is not implementation authorization. No mandatory new service or backend.
 
 ## 12. Default decision rule
 
