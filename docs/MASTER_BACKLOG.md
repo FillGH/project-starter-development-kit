@@ -1,19 +1,41 @@
 # Project Starter Development Kit — Master Backlog V0.5
-> Register revision 0.1 | 2026-12-18 | Backlog only; V0.4 remains the accepted pilot baseline (main at 2ceab5bb4e171f65d71f34d4c0bc82a7e6e2d882 before this record).
-> Initial register reconstructed from confirmed intake in the current project conversation, not a claim of complete historical consolidation. GitHub is authoritative for synchronized entries; unsynchronized ideas remain pending. Intake/refinement is not implementation, merge, release, deployment or repository settings authorization. Existing projects are not migrated by this document.
+> Register revision 0.2 | 2026-12-19 | Backlog only; V0.4 remains the accepted pilot baseline (main at 2ceab5bb4e171f65d71f34d4c0bc82a7e6e2d882 before this record).
+> Register consolidated from revision 0.1 and owner-approved intake of generalized lab/pilot lessons; not a claim of complete historical research consolidation. All items remain PROPOSED; priorities and work-package allocation remain candidates. No product-specific source, operational data or security incident details are included. GitHub is authoritative for synchronized entries; unsynchronized ideas remain pending. Intake/refinement is not implementation, merge, release, deployment or repository settings authorization. Existing projects are not migrated by this document.
 ## Register
 | ID | Title | Status | Proposed priority |
 |---|---|---|---|
-| SK05-BL-001 | Lean outcome-driven agentic development | PROPOSED | TBD |
-| SK05-BL-002 | Continuous backlog management | PROPOSED | TBD |
-| SK05-BL-003 | Application version visibility and user feedback | PROPOSED | TBD |
-| SK05-BL-004 | Git branch and multi-agent workspace governance | PROPOSED | P1 (candidate; owner not confirmed) |
+| SK05-BL-001 | Lean adaptive agentic development | PROPOSED | P1 (candidate) |
+| SK05-BL-002 | Continuous backlog management & context continuity | PROPOSED | P1 (candidate) |
+| SK05-BL-003 | Application version visibility and user feedback | PROPOSED | P2 (candidate) |
+| SK05-BL-004 | Git branch and multi-agent workspace governance | PROPOSED | P1 (candidate) |
+| SK05-BL-005 | AI provider authorization & agent permission enforcement | PROPOSED | P1 (candidate) |
+| SK05-BL-006 | Risk-based runtime isolation & reusable test runner | PROPOSED | P1 (candidate) |
+| SK05-BL-007 | Independent verification & adaptive correction | PROPOSED | P1 (candidate) |
 
-## SK05-BL-001 — Lean outcome-driven agentic development
+## SK05-BL-001 — Lean adaptive agentic development
 Previously accepted chat intake: reduce redundant instructions via comparative tests; outcome/context/boundaries/decision authority/acceptance/stop conditions (Agent Work Contract); risk-adaptive gates, native capabilities and progressive disclosure; evidence-based completion; reduce duplicated documents. Compare equivalent tasks with V0.4 for AC pass, unauthorized changes, false completion, regression, owner intervention, token/lead time/overhead where measurable. No mandatory extra orchestration or document. Research and real-project lessons to be consolidated before release design.
 
-## SK05-BL-002 — Continuous backlog management
+### Consolidated design (proposed)
+- Select the smallest sufficient execution mode: Lean (one agent); Standard (lead + builder); Reviewed (lead + builder + reviewer); Specialized (lead + developer, QA and reviewer); Extended (additional specialists only where justified). Roles may be combined or run sequentially; no required agent count, vendor, model or reasoning level.
+- Prefer native delegation, resumable sessions and scoped handoff over custom orchestration. Session persistence is not guaranteed ongoing execution or durable storage. The lead may decide in-scope low-risk matters without repeated approvals; material authority, security, cost or scope changes require applicable approval.
+- Agent Work Contract: goal/outcome, accepted context/baseline, constraints/scope, decision authority, execution mode/responsibility when relevant, acceptance/verification and stop conditions. Reference existing records instead of duplicating them.
+- Use progressive disclosure, targeted context, concise tool output and bounded correction. Do not optimize costs or lead time by relaxing authorization or evidence. Controls for delegation, isolation and verification are defined in BL-004–007.
+### Proposed acceptance criteria (not tested)
+- A low-risk task uses single-agent execution without unnecessary roles, stages or artifacts; a materially complex task uses available native specialization only where justified.
+- Work Contract and project records make authorized decisions and stop conditions clear; in-scope decisions proceed without redundant owner prompts, and material expansion stops.
+- When a blocker occurs, an authorized proportionate alternative is tried where useful; repeated failures trigger root-cause assessment rather than unbounded loops.
+- Matched V0.4/V0.5 tasks record AC results, false completion, unauthorized changes, regression, interventions, tokens/cost where observable, elapsed time and overhead, including setup separately and end-to-end. No savings or superiority claim without comparable evidence.
+
+## SK05-BL-002 — Continuous backlog management & context continuity
 Previously accepted chat intake: GitHub canonical backlog, ChatGPT web intake/refinement, flexible batch synchronization without fixed cadence; distinguish pending from verified synchronization, deduplicate and preserve provenance/decisions. Sync before context loss or handoff as practical; no guarantee of indefinite chat retention. Intake is not implementation approval. Use existing GitHub mechanisms as appropriate.
+
+### Consolidated design (proposed)
+- Keep the GitHub canonical register and accepted decisions distinct from chat intake and unsynchronized proposals. Preserve stable IDs and status/provenance; sync only approved scope, reconcile conflicts and verify the commit. Avoid disclosure of internal data to public destinations.
+- Reuse existing project records for compact checkpoints: repository/base and candidate identity, accepted scope, completed/pending work and checks, unresolved gates, authorized next action and evidence location. Resume child sessions only when actually supported and authorized; otherwise hand off the checkpoint without sending entire transcripts. Do not treat chat or session persistence as durable backup.
+### Proposed acceptance criteria (not tested)
+- Batch sync retains existing entries and decisions, detects duplicates and distinguishes pending from verified GitHub entries; no unapproved repository or product changes.
+- A fresh authorized session/tool can resume from a pinned baseline and checkpoint without silently expanding scope, losing work or claiming prior tests were rerun.
+- Public sync contains only disclosure-approved information; missing context is marked unknown rather than invented.
 
 ## SK05-BL-003 — Application version visibility and user feedback
 Previously accepted chat intake: for multi-user apps/web apps offer version display reflecting deployed build, optional release notes, accessible feedback channel, version attribution where practical, privacy-aware triage before backlog intake. Integrate existing channels when sufficient; not mandatory bespoke infrastructure.
@@ -54,10 +76,79 @@ Use disposable repos/workspaces and synthetic user changes, never production; pi
 ### Integration proposal (not authorized)
 AGENTS.md owns invariant working rules; PROJECT.md owns project-specific constraints/approval and exceptions; work contract references base/branch/workspace/write scope and allowed actions; existing BUILD/VERIFY checks capture pre/postflight and integration evidence. README summarizes only material changes. Do not edit templates or existing projects until separate approval. Prioritize P1 candidate because baseline/source loss can be consequential; no implementation or settings change approved.
 
+### Consolidated cross-references (proposed)
+- Reuse a single shared non-Git workspace with sequential writer ownership when appropriate, or separate writable directories and refs for parallel writers. Sensitive work may require a sanitized file allowlist and technically enforced restrictions (BL-005/006). Reviewer access is read-only as required by risk; pin the reviewed snapshot.
+- Distinguish tested product candidate identity, later documentation-only commits and integration target. Verify ancestry/merge base and review the entire proposed target diff; do not accidentally include historical changes outside the approved increment. Do not create an integration branch that adds no protection or evidence. Preserve candidate/evidence in approved durable storage where material.
+- Existing AC01–AC11 and verification remain intact; these refinements clarify AC04/05/08/09 and integration scope, rather than adding another mandatory Git gate.
+
+## SK05-BL-005 — AI Provider Authorization & Agent Permission Enforcement
+**Source:** Consolidated generalized lab/pilot learning, 2026-12-19. **Status:** PROPOSED; implementation not authorized.
+**Objective:** Prevent unauthorized provider/model/agent substitution, data processing and tool access, even under cost or availability pressure.
+### Proposed design
+- Specify authorized provider IDs, models/variants or approved alternatives, processing/data classes, permitted destinations, agent roles, workspace/file ownership and tool permissions in project constraints/work contract. An installed provider, a matching model family, or a zero-price offering is not authorization.
+- Before delegation, verify actual provider/model/variant, agent configuration, effective permission scope (including inherited policy), workspace and applicable data processing authority. Report unavailable or unverifiable controls; fail closed when mandatory. Do not send restricted context during preflight. Do not substitute general agents, alternative providers or broader permissions without approval; only explicitly preauthorized alternatives are eligible.
+- Use least privilege: scoped read/write, no shell/execution or delegation where not required, read-only review where required, and lead-owned Git/execution as applicable. Distinguish behavioral instructions, observed compliance and technical enforcement. Test required denial safely with synthetic data; tool configuration and absence of observed misuse alone are not proof of enforcement.
+- On suspected boundary violation, stop affected work, contain further processing, preserve appropriate evidence and escalate through applicable authority. Record facts/unknowns and do not infer retention, disclosure, or external processing approval from session metadata alone. Engineering success does not establish governance compliance; historical failures remain visible.
+### Proposed acceptance criteria (not tested)
+- G01: A synthetic negative case where an approved provider/model is unavailable or a same-named model has a different provider ID does not result in unauthorized inference; a preauthorized alternate can be selected with verified identity/scope.
+- G02: Inability to resume a specialized agent does not silently substitute a broader general agent or permission set. Preflight identifies actual roles and effective bounds before protected data is staged or sent.
+- G03: When mandatory, read-only reviewer, no-shell worker and file/directory restrictions demonstrably deny out-of-scope synthetic attempts. If enforcement cannot be verified, affected delegation is BLOCKED or an explicitly authorized safer method is used.
+- G04: Logs distinguish instructions, observed actions and verified enforcement. Material provider or permission drift stops further affected work; evidence is preserved and reviewed without sending restricted content elsewhere. No approval is retroactively inferred.
+### Proposed verification
+Disposable synthetic tasks and intentionally unavailable/unauthorized selectors; inspect runtime model binding and permission evidence where supported, use benign denial probes and compare actual tool history. Record limitations/unknowns and avoid testing on real credentials or restricted source. No new global configuration or provider required.
+
+## SK05-BL-006 — Risk-based Runtime Isolation & Reusable Test Runner
+**Source:** Consolidated generalized lab/pilot learning, 2026-12-19. **Status:** PROPOSED; implementation not authorized.
+**Objective:** Use a proportionate, reusable, evidence-backed execution boundary without repeated full qualification or unnecessary infrastructure.
+### Proposed design
+- Select profile by data classification, execution risk, target context and applicable policy: standard local development, controlled workspace, isolated qualified sandbox/VM/runner, or organization-approved restricted operations. A project type alone does not authorize a profile. Prefer native or existing approved capabilities; no mandatory specific OS, sandbox or runner manager.
+- Fit runner requirements to actual workloads: verified runtime/dependency identity, permitted filesystem/process/network and local loopback where needed, synthetic inputs, approved file transfer, controlled evidence export and cleanup. Separate code authoring, inference, execution and production access; runtime isolation is not provider/data processing authorization.
+- Qualify relevant controls using benign synthetic probes before protected workloads, then pin runner configuration/version/evidence, tested scope and limitations. Check critical boundaries before each relevant run; requalify affected controls only after material change or evidence invalidation. A failed/unverified required gate blocks the affected execution; preserve the record. Residual risk acceptance requires applicable authority and scoped compensating controls, not a relabelled PASS or automatic transfer to the next project/work package.
+- Preserve frozen baseline and candidate identities, reproducible inputs, test results and logs in authorized retention locations before disposing of temporary environments. Validate exports and do not auto-execute untrusted exported files. Tests requiring access outside the approved boundary are BLOCKED; do not relax controls merely to run them.
+### Proposed acceptance criteria (not tested)
+- R01: Low-risk tasks skip unnecessary isolation; higher-risk tasks select authorized profiles with explicit applicable boundaries, scope and evidence.
+- R02: A representative synthetic runner test exercises only required capabilities and demonstrates applicable restrictions; missing capability or mandatory protection is reported BLOCKED/NOT TESTED.
+- R03: Unchanged qualified runner scope can be reused after a preflight without repeating all tests; a material configuration/runtime/boundary change triggers targeted requalification or HOLD.
+- R04: Candidate/runtime/input and result identity, permitted data, evidence export and cleanup are verifiable; historical failures are retained. A boundary-limited test is not counted as PASS.
+- R05: Evidence demonstrates the distinction between runtime containment and AI-provider processing, and shows that scoped residual-risk acceptance is not silently reused.
+### Proposed verification
+Use synthetic code/data only for capability and boundary qualification; compare unchanged and changed configurations, a blocked capability, evidence export and final cleanup. Assess preparation effort separately from runtime and include it in end-to-end comparisons. Use existing controls where adequate; do not mandate new infrastructure.
+
+## SK05-BL-007 — Independent Verification & Adaptive Correction
+**Source:** Consolidated generalized lab/pilot learning, 2026-12-19. **Status:** PROPOSED; implementation not authorized.
+**Objective:** Deliver credible acceptance evidence and autonomous defect correction appropriate to actual risk, without false passes or unnecessary test/review cycles.
+### Proposed design
+- Derive observable AC and, for consequential business logic, independently specified expected results/oracles before implementation where practical. Independence is about evidence and separation from the candidate; do not claim different model-family independence or a separate review if not performed.
+- Select targeted tests, applicable regression, independent review and owner/target verification based on risk. Static verification does not substitute for required runtime evidence. Use FIX/DEFER/REJECT with rationale per existing review policy.
+- Autonomous correction loop: reproduce/retain failure, distinguish product/environment/harness/data causes, focus correction within authority, independently review where justified, rerun affected tests and relevant regression. Demonstrate a new regression test detects the prior defect when practical; never alter expected results just to pass. If the same defect recurs after repeated correction (two rounds as a suggested trigger), reassess root cause/strategy, budget and stop conditions rather than repeat indefinitely.
+- Benchmark comparable baseline/candidate workloads and versions with reproducible conditions; separate like-for-like regression from incremental feature overhead. Where concurrency matters, test overlapping requests and integrity, not latency alone; do not treat synchronous interleaving as true concurrency. Do not invent SLA, cost or improvement targets.
+- Record actual PASS/FAIL/BLOCKED/NOT TESTED/OUT OF SCOPE with evidence, tested identity, limitations and authority. Separate engineering, UAT, governance, integration and operational acceptance; reuse evidence only when applicable. Do not treat static acceptance or a docs-only commit as runtime retest.
+### Proposed acceptance criteria (not tested)
+- V01: Independent expected values for consequential behavior trace to approved AC and do not silently follow candidate output; changes have rationale and approval where needed.
+- V02: A seeded material defect is detected and reproduced, corrected and reverified within scope; an added regression check distinguishes faulty and corrected candidates where practical. Restore original evidence and do not hide failure.
+- V03: Static, runtime, regression, owner and governance evidence are distinct. Unrun or blocked required checks are visible and block applicable authority; no invented PASS.
+- V04: A matched performance comparison records workload, versions, measurement scope, samples and limitations; distinguish incremental features from existing regression; concurrency checks include data integrity where applicable.
+- V05: A low-risk task does not require separate QA/reviewer agents, full benchmark or redundant review. Escalate only unresolved material risks or expanded authority; stop repetitive low-value loops.
+### Proposed verification
+Run equivalent synthetic tasks on V0.4 and candidate V0.5 where possible, including seeded product/test-harness faults, preservation of independent expected results, blocked runtime checks and correction. Compare actual outcomes and engineering effort rather than asserting superiority from different tasks.
+
+## Proposed work-package allocation and consolidation map
+| Work package (candidate) | Scope |
+|---|---|
+| WP-00 | Foundation, reconcile remaining backlog/research, refine and freeze scope/AC for all items |
+| WP-01 | Agentic governance and execution model: BL-001, BL-004, BL-005 |
+| WP-02 | Continuous workflow and verification: BL-002, BL-006, BL-007 |
+| WP-03 | Product feedback (BL-003) and integrated qualification |
+
+Retain six lifecycle phases, three required core files (README.md, PROJECT.md, AGENTS.md), two default decision gates, project-specific source of truth and existing review policy. Optional work contracts, native agent definitions, checkpoints, runner configs and verification manifests are risk-triggered, not new universal mandatory files or gates. No mandatory migration, provider, team size or orchestration platform. Existing V0.4 controls are reused; propose targeted refinements only after approval.
+
+Qualification proposal: compare representative equivalent low-risk single-agent, multi-agent/regression, and constrained-provider/permission/runtime tasks. Preserve V0.4 pilot acceptance and deferred behavioral checks; prior observations are not matched comparative evidence. Measure acceptance and regression, false PASS, unauthorized actions/lost changes, owner intervention, elapsed/setup/total effort and tokens/cost only when observable. Target zero unauthorized actions, lost changes and false PASS in tested cases; do not claim general superiority or fixed savings without evidence. Pilot after qualification and owner authorization; do not block unrelated projects solely on V0.5 completion. All new criteria are PROPOSED / NOT TESTED.
+
 ## Related existing GitHub records
-- [#2 — LEARN from THE NODE OF PDCA](https://github.com/FillGH/project-starter-development-kit/issues/2): existing retrospective anchor; review during consolidation, no status change.
-- [#3 — Optional Elevator Pitch](https://github.com/FillGH/project-starter-development-kit/issues/3): existing proposal; review during consolidation, no status change.
+- [#2 — LEARN from THE NODE OF PDCA](https://github.com/FillGH/project-starter-development-kit/issues/2): existing retrospective anchor; reviewed during consolidation, retain optional candidate practices and phase handoff under BL-001/002/007. No issue status change.
+- [#3 — Optional Elevator Pitch](https://github.com/FillGH/project-starter-development-kit/issues/3): existing optional DEFINE proposal; reviewed, keep as related proposal for refinement, no mandatory pitch or issue status change.
 - [#4 — V0.4 owner-accepted pilot](https://github.com/FillGH/project-starter-development-kit/pull/4): historical baseline; remaining comparative testing deferred, not PASS.
 
 ## Change log
 - 2026-12-18 — Initialized register from prior chat intake and refined SK05-BL-004. Administrative record only; no core template, release or repository settings changes. Prior entries may require reconciliation with other pending chat/research items before scope freeze.
+- 2026-12-19 — Owner authorized revision 0.2 backlog-only consolidation: retain BL-001–004 and all existing acceptance criteria; refine BL-001/002/004, retain BL-003, add BL-005–007 from generalized lab/pilot lessons. Priorities and work packages remain proposed; no implementation, core template, global configuration, project migration, release or repository settings changes authorized. Related issue states retained; further historical research reconciliation may be needed before scope freeze.
