@@ -1,6 +1,6 @@
 # Project Definition
 
-> **Project Starter Development Kit template revision: v0.4**  
+> **Project Starter Development Kit template revision: v0.5 development candidate (WP-01; not released)**  
 > This file is the **engineering source of truth** for the project.  
 > Keep it concise. Add detail only when it improves decisions, implementation, verification, or operation.
 
@@ -43,6 +43,8 @@ Before costly architecture/integration decisions, resolve material target contex
 - [Constraint 1]
 - [Constraint 2]
 
+**Material authority and trust constraints — when applicable:** specify approved data classes/destinations, AI provider and exact model/variant or explicitly authorized alternatives, tool/skill/plugin/MCP and agent permissions, required enforcement, and relevant versions/configuration. Record unknowns and restrictions before protected processing; no provider or permission substitution by inference. Reference policy/approved records; do not copy credentials or sensitive material here.
+
 ## 5. Assumptions / Unknowns
 
 State assumptions explicitly. Unknowns that could materially change the design should be resolved before or during DESIGN.
@@ -62,6 +64,8 @@ State assumptions explicitly. Unknowns that could materially change the design s
 - [ ] [Explicitly excluded capability]
 
 Do not move an out-of-scope item into the current baseline without an explicit decision.
+
+**Work contract — use the task prompt or existing records; no extra required file.** Reference the approved goal, current baseline, in/out scope and constraints above; state permitted decisions/actions (including Git authority), execution mode and responsibility/file ownership when relevant, acceptance/verification, and stop/escalation conditions. Resolve material uncertainty or obtain authority before affected work. A short low-risk contract can reference existing sections rather than duplicate them.
 
 ## 7. Solution / Design
 
@@ -134,7 +138,7 @@ Acceptance criteria define what evidence is required to consider the baseline co
 - **AC1:** [Given/when/then or clear pass/fail criterion]
 - **AC2:** [Criterion]
 
-Verification may be manual or automated depending on risk and value. For material checks, distinguish **PASS / FAIL / NOT TESTED (including owner-deferred) / OUT OF SCOPE** and keep short evidence or rationale tied to the tested baseline and relevant conditions. A build pass does not substitute for target-environment verification. Identify required acceptance criteria and responsible authorities where they differ; outstanding required checks block the applicable release or real-use authorization.
+Verification may be manual or automated depending on risk and value. For material checks, distinguish **PASS / FAIL / BLOCKED / NOT TESTED (including owner-deferred) / OUT OF SCOPE** and keep short evidence or rationale tied to the tested baseline and relevant conditions. A build pass does not substitute for target-environment verification. Identify required acceptance criteria and responsible authorities where they differ; outstanding required checks block the applicable release or real-use authorization.
 
 ## 10. Important Risks
 
@@ -173,6 +177,8 @@ Summarize exactly what this baseline intends to deliver:
 
 A baseline may change. Changes must be visible and deliberate rather than silently changing requirements during implementation.
 
+**Git / collaboration — when applicable:** record or reference expected repository/target, approved base/ref, development branch, scoped writers and integration owner, pre/postflight evidence, authorized commit/push/integration/merge boundaries and unresolved checks. Parallel writers need separate writable directories and refs; keep a consistent review snapshot. See `AGENTS.md` for rules; no extra worktree or record for read-only work.
+
 **Candidate/artifact and handover — when applicable:** Record exact source and delivered artifact identity, verification scope, trusted delivery, approved storage/retention (including expiry and recoverability), operator/maintenance ownership, and promotion/update/rollback conditions. Reuse the frozen artifact only where compatible; do not overwrite it. Record material operational follow-up and feedback decisions here or link to existing records.
 
 ## 13. Important Decisions
@@ -205,6 +211,7 @@ Implementation may start when there is enough clarity to avoid coding from guess
 - [ ] Design direction is sufficient for implementation.
 - [ ] Acceptance criteria exist.
 - [ ] Material risks have been considered.
+- [ ] Work authority and any required provider/tool/workspace boundaries are clear and established before the affected operation.
 - [ ] For UI-heavy products where interface decisions drive implementation, the important user flows have an accepted UI/UX interaction baseline from a representative prototype/preview.
 
 ## Ready to Release
