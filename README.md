@@ -1,8 +1,9 @@
 # Project Starter Development Kit
 
-> **v0.5 development candidate — Lean & Governed Agentic Development (WP-03; qualification pending)**
+> **v0.5 — Lean & Governed Agentic Development**
 >
-> Not a released revision. V0.4 remains the accepted pilot baseline until a separate release decision.
+> [Release notes and qualification limits](https://github.com/FillGH/project-starter-development-kit/blob/v0.5/docs/V0.5-RELEASE.md) · [V0.4 rollback reference](https://github.com/FillGH/project-starter-development-kit/tree/2ceab5bb4e171f65d71f34d4c0bc82a7e6e2d882)
+> Existing projects retain their accepted versions until their owners approve a migration.
 
 A lightweight, risk-based starter for engineering and software projects. It is designed to be reusable across web apps, dashboards, automations, AlgoTrade systems, industrial tools, scripts, and other technical projects without forcing heavyweight process onto small work.
 
@@ -113,10 +114,10 @@ Lessons from delivered internal applications refine early target context, operat
 
 **Unchanged at v0.4:** Six lifecycle stages, three core files, two default decision gates, risk-based controls, `FIX / DEFER / REJECT` review policy, and technology independence. No mandatory migration, classification matrix, CI workflow or additional file.
 
-## V0.5 candidate (WP-01–03)
+## What changed in v0.5
 
-Adds adaptive execution/work contracts, Git/workspace and provider governance, continuity, scoped runner reuse, adaptive verification and optional version/feedback guidance. Integrated qualification limitations remain visible; full behavioral acceptance and separate release are pending.
+Adds adaptive execution/work contracts, Git/workspace and provider governance, continuity, scoped runner reuse, adaptive verification and optional version/feedback guidance. WP-03R1 clarifies how to preserve intake identifiers when synchronizing a backlog.
 
 ## Pilot rule
 
-V0.4 remains the owner-accepted pilot baseline. Treat **v0.5** as a development candidate until qualification and separate release approval; no comparative superiority or savings are claimed. Promote rules only when repeated experience or high-severity evidence shows value.
+The synthetic pilot tested specific agent decisions. It establishes neither general superiority nor savings. Technical enforcement and runtime isolation require project-specific evidence where applicable. Promote rules only when repeated experience or high-severity evidence shows value.

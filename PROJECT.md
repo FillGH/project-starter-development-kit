@@ -1,6 +1,6 @@
 # Project Definition
 
-> **Project Starter Development Kit template revision: v0.5 development candidate (WP-03; qualification pending; not released)**  
+> **Project Starter Development Kit template revision: v0.5 (WP-03R1). See release notes for qualification limits.**
 > This file is the **engineering source of truth** for the project.  
 > Keep it concise. Add detail only when it improves decisions, implementation, verification, or operation.
 
