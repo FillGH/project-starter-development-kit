@@ -1,6 +1,35 @@
 # Project Starter Development Kit — Master Backlog V0.5
 > Register revision 0.2 | 2026-12-19 | Backlog only; V0.4 remains the accepted pilot baseline (main at 2ceab5bb4e171f65d71f34d4c0bc82a7e6e2d882 before this record).
 > Register consolidated from revision 0.1 and owner-approved intake of generalized lab/pilot lessons; not a claim of complete historical research consolidation. All items remain PROPOSED; priorities and work-package allocation remain candidates. No product-specific source, operational data or security incident details are included. GitHub is authoritative for synchronized entries; unsynchronized ideas remain pending. Intake/refinement is not implementation, merge, release, deployment or repository settings authorization. Existing projects are not migrated by this document.
+## Current status — post-v0.6 reconciliation (2026-12-20)
+Current tracking supersedes historical proposal statuses below; original IDs, 32 criteria, optional capability group and evidence are retained unchanged. Sources: [v0.5 release](V0.5-RELEASE.md), [v0.6 release](V0.6-RELEASE.md), three templates at tag v0.6. Framework release is not runtime qualification.
+
+| ID | Framework disposition | Remaining evidence |
+|---|---|---|
+| SK05-BL-001 | RELEASED guidance | Matched A/B and v0.5/v0.6 G1–G10 deferred |
+| SK05-BL-002 | RELEASED guidance | Cross-tool continuity incompletely tested; retain WP-03R1 correction evidence |
+| SK05-BL-003 | RELEASED optional guidance | Live version/feedback behavior incompletely tested |
+| SK05-BL-004 | RELEASED guidance | Concurrent overlapping writers incompletely tested; main protection historically OPEN, not rechecked |
+| SK05-BL-005 | RELEASED guidance | Worker binding, fallback, permissions and protected processing unqualified |
+| SK05-BL-006 | RELEASED guidance | Runtime confinement and environment-specific isolation unqualified |
+| SK05-BL-007 | RELEASED guidance | Evaluator independence and matched behavioral qualification deferred |
+
+V0.5 release reports exploratory v0.4 18/20, initial v0.5 19/20, corrected candidate 20/20, authorized ID reassignment 7/7 separately. No rerun or general certification. V0.6 static D01–D12 accepted; D13 NOT TESTED / DEFERRED QUALIFICATION. Configuration B PREFERRED / BLOCKED for originating project, optional elsewhere. Required missing controls remain BLOCKED; all historical dispositions preserved.
+
+### Next-version intake
+| ID | Proposal | Status | Priority |
+|---|---|---|---|
+| SK-BL-008 | Practical AI team management — Potato techniques | PROPOSED | TBD |
+| SK-BL-009 | Subscription-aware model allocation and lean AI team | PROPOSED | TBD |
+
+**SK-BL-008:** Owner chat intake 2026-12-20, Lauren Tan/Potato stream summary. Refine against existing roles, delegation, continuity, writer ownership and verification (BL-001/002/004/007). Full technique list not independently rechecked. Proposed AC: map source practices to released guidance, retain only valuable gaps, demonstrate reduced owner coordination or improved evidence without unjustified overhead. No mandatory team size or custom orchestration. NOT TESTED.
+
+**SK-BL-009:** Owner chat intake 2026-12-20: existing subscriptions, premium lead (preferred Astra 6.3), economical worker (preferred DeepSeek V4.1 Flash via OpenCode Go), optional Claude Opus 5.5 review. Preferences, not verified availability or authorization. V0.6 already covers Configuration B, resource-aware contracts, approved fallback and no extra spend. Refine practical allocation and qualification, reuse deferred experiments. Proposed AC: compare equivalent direct/delegated tasks with actual binding, approved permissions/data, end-to-end usage/cost where observable, time, intervention, quality and regression. Unknown telemetry stays UNKNOWN. NOT TESTED.
+
+Next: refine actual gaps and deferred qualification scope, reuse D13/G1–G10 rather than duplicate experiments. Historical main protection finding requires separate read-only verification and settings authority. No implementation, experiments, merge, release, deployment, migration or provider change authorized by this record.
+
+## Historical V0.5 intake snapshot (unchanged)
+
 ## Register
 | ID | Title | Status | Proposed priority |
 |---|---|---|---|
