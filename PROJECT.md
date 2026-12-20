@@ -67,7 +67,12 @@ State assumptions explicitly. Unknowns that could materially change the design s
 
 Do not move an out-of-scope item into the current baseline without an explicit decision.
 
-**Work contract — use the prompt or existing records, no extra file:** reference goal/base, scope/constraints, permitted decisions/actions (including Git), relevant mode/ownership, acceptance/verification and stop conditions. See AGENTS §1; resolve material uncertainty or authority before affected work.
+**Resource-aware work contract — use the prompt or existing records, no extra file.** Record or reference the following as applicable. The owner can sign off once on a bundle of work packages:
+
+- **Work:** goal, accepted base, work packages, scope/exclusions, constraints, acceptance criteria and required verification.
+- **Authority:** allowed actions (including specific Git and integration steps), autonomous decisions, mode, role limits and ownership; reference §4 for provider, model, variant, fallback, data and workspace boundaries.
+- **Resources:** time, usage, concurrency and spend limits, available measurements and approved response to low allowance. Default: no extra spend.
+- **Stops:** identify mandatory gates and when to pause for a decision (e.g. scope expansion, missing controls or exhausted budget). Resolve material uncertainty before affected work. See AGENTS §§1–3, 6.
 
 ## 7. Solution / Design
 

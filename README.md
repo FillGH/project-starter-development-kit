@@ -61,7 +61,7 @@ Use the PROJECT.md checklist: required acceptance and target verification, contr
 
 ## Adaptive execution
 
-Choose the smallest sufficient execution mode for the work package:
+Choose the smallest sufficient execution mode for the work package. Start routine, bounded work in Lean. Use deterministic tools for repeatable checks. For substantial work that can be divided, weigh capability, risk and expected resource benefit against handoff and review effort.
 
 | Mode | Illustrative team |
 |---|---|
@@ -71,7 +71,9 @@ Choose the smallest sufficient execution mode for the work package:
 | Specialized | Lead + developer + QA + reviewer |
 | Extended | Specialists justified by the work |
 
-Roles may be combined or sequential; no mandatory agent count, vendor/model, controller or reasoning effort. Use a short work contract in the task prompt or existing records (PROJECT §6). Follow AGENTS for authority, provider, trust and workspace boundaries; a worktree is not a sandbox.
+Roles may be combined or sequential; no mandatory agent count, vendor/model, controller or reasoning effort. **Configuration B (Premium Lead + Execution Worker)** is an optional project choice within these modes. It requires a separate authorized worker to perform a bounded assignment. The Lead owns design, integration and critical verification.
+
+Agree on actions, limits and stop conditions in the work contract (PROJECT §6). No extra spend by default. Follow AGENTS §§1–3, 6 for routing, authority, provider, trust and workspace boundaries; a worktree is not a sandbox.
 
 ## Continuity, runtime and verification
 
