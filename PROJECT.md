@@ -149,7 +149,7 @@ Acceptance criteria define what evidence is required to consider the baseline co
 - **AC1:** [Given/when/then or clear pass/fail criterion]
 - **AC2:** [Criterion]
 
-Record required AC/authority, tested baseline and evidence or rationale per AGENTS §7 (PASS / FAIL / BLOCKED / NOT TESTED / OUT OF SCOPE). Reference independent expected results/inputs for consequential logic, original failures and regression evidence, and comparable workload conditions if material. Unmet required checks block applicable real-use authority.
+For each required AC, reference the authority, tested candidate and result or reason per AGENTS §7 (PASS / FAIL / BLOCKED / NOT TESTED / OUT OF SCOPE). Link original failures, correction decisions, subsequent attempts and regression evidence. Reference independent expected results/inputs for consequential logic and comparable workload conditions if material. Unmet required checks block applicable real-use authority.
 
 ## 10. Important Risks
 
@@ -182,7 +182,9 @@ A baseline may change. Changes must be visible and deliberate rather than silent
 
 **Candidate/artifact and handover — when applicable:** Record exact source and delivered artifact identity, verification scope, trusted delivery, approved storage/retention (including expiry and recoverability), operator/maintenance ownership, and promotion/update/rollback conditions. Reuse the frozen artifact only where compatible; do not overwrite it. Record material operational follow-up and feedback decisions here or link to existing records.
 
-**Continuity checkpoint — when useful:** reference authoritative backlog/location and stable IDs, pending vs verified sync, accepted scope/base and current candidate, completed/pending work and checks, unresolved gates, authorized next action, and evidence/decision locations. Use existing records or a concise handover; verify before resuming and mark unknowns. No extra required file or fixed sync cadence.
+**Continuity checkpoint — when useful:** use stable IDs to link the authoritative backlog, PENDING SYNC or VERIFIED SYNC status, accepted scope/base, candidate, AC and results (§9), allowed data (§4), decisions and unresolved authority. Note completed/pending work and checks, open gates and next authorized action. Verify before resuming and mark unknowns. No extra required file or fixed sync cadence.
+
+**Owner summary:** in the existing record or handover, answer **Done?** (outcome, candidate and what the evidence covers), **Need Owner?** (next decision, if any) and **Risk?** (remaining risks, limitations and pending gates). Distinguish acceptance by each authority.
 
 ## 13. Important Decisions
 
