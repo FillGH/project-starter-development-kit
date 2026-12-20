@@ -28,6 +28,22 @@ V0.5 release reports exploratory v0.4 18/20, initial v0.5 19/20, corrected candi
 
 Next: refine actual gaps and deferred qualification scope, reuse D13/G1–G10 rather than duplicate experiments. Historical main protection finding requires separate read-only verification and settings authority. No implementation, experiments, merge, release, deployment, migration or provider change authorized by this record.
 
+### Owner-approved operating configuration — 2026-12-21
+
+Administrative consolidation only; v0.6 Core Framework remains unchanged. This section is the current shared operating preference and supersedes the earlier SK-BL-009 proposal only for model allocation; historical intake, original AC and qualification evidence remain intact.
+
+| Role | Current preferred model | Route |
+|---|---|---|
+| Team Lead | Astra 6.3 | Existing OpenAI subscription |
+| Primary Execution | DeepSeek V4.1 Flash | OpenCode Go |
+| Optional Reviewer | Claude Opus 5.5 | Existing Claude subscription |
+
+Owner selects defaults monthly or as needed; the last approved selection remains current until superseded. Reference this section in each project's existing work contract, subject to project-specific authority and data restrictions. No automatic switching, repeated pricing research, model router, monitoring service or new infrastructure. Use a verified preauthorized alternative only within approved limits; otherwise checkpoint and HOLD affected work when quota, capability, availability or required controls prevent execution. No extra spend. Actual model/provider binding and permissions must be verified under AGENTS §§2–3; preferences alone do not authorize processing or prove delegation.
+
+SK-BL-009 refinement: Owner-configurable Model Allocation. ORC simulation owner-reported unexpectedly high quota consumption motivates the change; no usage logs or comparative cost measurements verified. Administrative configuration approved; behavioral qualification remains NOT TESTED, Configuration B originating-project BLOCKED unchanged. Proposed comparative AC above retained for future qualification, not required as a new administrative task. Unknown telemetry remains UNKNOWN. No change to SK-BL-008 or prior qualification dispositions.
+
+Final Lean Consolidation scope: synchronize BL-009 refinement, record shared defaults, verify documentation and GitHub readback. No core edits, v0.7, infrastructure, experiments, migration, merge, release or deployment. Close this administrative round after verification; future work uses v0.6 with applicable gates.
+
 ## Historical V0.5 intake snapshot (unchanged)
 
 ## Register
