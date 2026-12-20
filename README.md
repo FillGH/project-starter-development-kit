@@ -1,8 +1,8 @@
 # Project Starter Development Kit
 
-> **v0.5 — Lean & Governed Agentic Development**
+> **v0.6 — Core Framework**
 >
-> [Release notes and qualification limits](https://github.com/FillGH/project-starter-development-kit/blob/v0.5/docs/V0.5-RELEASE.md) · [V0.4 rollback reference](https://github.com/FillGH/project-starter-development-kit/tree/2ceab5bb4e171f65d71f34d4c0bc82a7e6e2d882)
+> [Release notes and qualification limits](https://github.com/FillGH/project-starter-development-kit/blob/v0.6/docs/V0.6-RELEASE.md) · [V0.5 rollback reference](https://github.com/FillGH/project-starter-development-kit/tree/53a845ef8cc820cf5086f2238ec87184c201390e)
 > Existing projects retain their accepted versions until their owners approve a migration.
 
 A lightweight, risk-based starter for engineering and software projects. It is designed to be reusable across web apps, dashboards, automations, AlgoTrade systems, industrial tools, scripts, and other technical projects without forcing heavyweight process onto small work.
@@ -119,6 +119,10 @@ Lessons from delivered internal applications refine early target context, operat
 ## What changed in v0.5
 
 Adds adaptive execution/work contracts, Git/workspace and provider governance, continuity, scoped runner reuse, adaptive verification and optional version/feedback guidance. WP-03R1 clarifies how to preserve intake identifiers when synchronizing a backlog.
+
+## What changed in v0.6
+
+The work contract now covers resource limits and authorized actions. Handoffs link decisions to evidence, and verification rules cover risk-based review, corrections and retries. Configuration B is optional. Its technical qualification and matched experiments remain deferred; the kit grants no permission to run a worker.
 
 ## Pilot rule
 

@@ -1,6 +1,6 @@
 # Project Definition
 
-> **Project Starter Development Kit template revision: v0.5 (WP-03R1). See release notes for qualification limits.**
+> **Project Starter Development Kit template revision: v0.6 (Core Framework).** The owner approved the framework guidance separately from experimental qualification. Project-specific security and acceptance gates still apply. See the v0.6 release notes for limits.
 > This file is the **engineering source of truth** for the project.  
 > Keep it concise. Add detail only when it improves decisions, implementation, verification, or operation.
 
