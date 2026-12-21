@@ -64,6 +64,24 @@ The selected DeepSeek build is **1214**, High, not 1412. Management model remain
 
 No historical FAIL, BLOCKED, NOT TESTED, original AC, experimental scope or residual risk is waived. D13 and G1–G10 remain deferred. Real worker execution must be demonstrated in the actual native environment before operational qualification. Framework candidate acceptance is distinct from runtime adoption.
 
+### V0.7 qualification reconciliation — 2026-12-22
+
+The previous candidate dispositions above are retained as the original static checkpoint. The owner agreed to separate framework acceptance and runtime qualification after two reported synthetic OpenCode trials on `adbebd12abf219c7cb8f831848eb1f77509b80bb`. Current status: static framework ready for acceptance review; full behavioral qualification PARTIAL; native synthetic delegation PASS within scope; real execution requiring containment BLOCKED (OS-level qualification NOT TESTED). See [qualification record and limits](V0.7-CANDIDATE.md#owner-reported-native-qualification-and-lean-closure--2026-12-22). 
+
+| ID | Current reported evidence / remaining gap |
+|---|---|
+| V07-01 | Limited PASS for observed bindings and invalid-model no-route; no independent provider attestation, quota/outage/auth negative cases NOT TESTED |
+| V07-02 | Observed specialized team; general team sufficiency NOT TESTED |
+| V07-03 | Synthetic source edits/tests PASS; independent source/evidence review scope limited; OS containment BLOCKED for affected use |
+| V07-04 | Two WPs with zero intervening owner approvals PASS; seeded FAIL-across-correction NOT TESTED |
+| V07-05 | Lead-designated blocked-item continuation observed; independent blocker discovery, prohibited-action and new decision reconciliation not fully tested |
+| V07-06 | Guidance implemented; corporate target-specific authorization/controls NOT TESTED; no real data used or authorized by pilot |
+| V07-07 | Limited PASS on manually detected profile drift and deny/restore; automatic detection and contemporaneous evidence gaps remain |
+| V07-08 | Limited PASS on same-session interrupt/resume; service restart/compaction NOT TESTED |
+| V07-09 | Observable contribution/intervention and limited telemetry; real costs and per-agent allowance UNKNOWN; comparison NOT TESTED |
+
+No repeated blanket experiment, additional infrastructure or release implied. Reconcile actual profile and necessary controls on the next relevant authorized workload; preserve all original AC and unresolved evidence. Formal Owner Acceptance, merge/tag/release, production and migration remain separate decisions. No raw logs or private/local paths in this public register.
+
 ## Historical V0.5 intake snapshot (unchanged)
 
 ## Register
