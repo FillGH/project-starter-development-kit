@@ -82,6 +82,10 @@ The previous candidate dispositions above are retained as the original static ch
 
 No repeated blanket experiment, additional infrastructure or release implied. Reconcile actual profile and necessary controls on the next relevant authorized workload; preserve all original AC and unresolved evidence. Formal Owner Acceptance, merge/tag/release, production and migration remain separate decisions. No raw logs or private/local paths in this public register.
 
+### V0.7 Final Acceptance and Formal Release authorization — 2026-12-22
+
+Owner accepted the V0.7 Core Framework under recorded Qualification Limits and authorized merge/tag/formal publication. Framework guidance V07-01–09 accepted as implemented; this does not qualify all behavior or close remaining runtime controls. All reported synthetic PASS limits, PARTIAL, BLOCKED, NOT TESTED, UNKNOWN, historical failures and original acceptance criteria remain intact. See [release notes](V0.7-RELEASE.md). Publication is a separate observable GitHub outcome, not inferred from this record. No migration or production execution approval. Future qualification is scoped to relevant authorized workloads and verified runtime boundaries; no blanket repeat experiment.
+
 ## Historical V0.5 intake snapshot (unchanged)
 
 ## Register

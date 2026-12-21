@@ -1,6 +1,6 @@
 # Project Definition
 
-> **Project Starter Development Kit template revision: v0.7 (Development Candidate).** Apply AGENTS.md autonomous execution rules within the owner-approved envelope. Project-specific controls and acceptance still apply; see candidate notes for qualification limits.
+> **Project Starter Development Kit template revision: v0.7 (Core Framework).** Apply AGENTS.md autonomous execution rules within the owner-approved envelope. Project-specific controls and acceptance still apply; see release notes for qualification limits.
 > This file is the **engineering source of truth** for the project.  
 > Keep it concise. Add detail only when it improves decisions, implementation, verification, or operation.
 

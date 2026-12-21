@@ -1,6 +1,6 @@
 # Agent and Developer Working Rules
 
-> **Project Starter Development Kit template revision: v0.7 (Development Candidate).** Autonomous engineering by default; see candidate notes for qualification limits.
+> **Project Starter Development Kit template revision: v0.7 (Core Framework).** Autonomous engineering by default; see release notes for qualification limits.
 
 This repository follows a lightweight, risk-based engineering process.
 
