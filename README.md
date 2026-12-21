@@ -1,8 +1,8 @@
 # Project Starter Development Kit
 
-> **v0.6 — Core Framework**
+> **v0.7 — Autonomous Engineering (Core Framework)**
 >
-> [Release notes and qualification limits](https://github.com/FillGH/project-starter-development-kit/blob/v0.6/docs/V0.6-RELEASE.md) · [V0.5 rollback reference](https://github.com/FillGH/project-starter-development-kit/tree/53a845ef8cc820cf5086f2238ec87184c201390e)
+> [Release notes and qualification limits](docs/V0.7-RELEASE.md) · [Candidate evidence](docs/V0.7-CANDIDATE.md) · [V0.6 accepted framework](https://github.com/FillGH/project-starter-development-kit/tree/v0.6) · [V0.5 rollback reference](https://github.com/FillGH/project-starter-development-kit/tree/53a845ef8cc820cf5086f2238ec87184c201390e)
 > Existing projects retain their accepted versions until their owners approve a migration.
 
 A lightweight, risk-based starter for engineering and software projects. It is designed to be reusable across web apps, dashboards, automations, AlgoTrade systems, industrial tools, scripts, and other technical projects without forcing heavyweight process onto small work.
@@ -59,21 +59,13 @@ Use the PROJECT.md checklist: required acceptance and target verification, contr
 
 **Mandatory Core Rules** apply where relevant; **Risk-based Controls** become mandatory once triggered by risk or policy; **Optional Capabilities** are selected for value. Use issues, PRs, independent review, tests, CI/CD, monitoring, backup and runbooks only as justified. Git implementation requires a development branch; see AGENTS for the read-only and administrative-record exceptions.
 
-## Adaptive execution
+## Autonomous execution
 
-Choose the smallest sufficient execution mode for the work package. Start routine, bounded work in Lean. Use deterministic tools for repeatable checks. For substantial work that can be divided, weigh capability, risk and expected resource benefit against handoff and review effort.
+Approve the outcome, scope, allowed actions, resource envelope and stop conditions once (PROJECT §6). Continue eligible work packages automatically: plan → delegate → implement → test → review → fix → integrate → checkpoint → next WP. Escalate material decisions and concrete blockers, not routine milestones.
 
-| Mode | Illustrative team |
-|---|---|
-| Lean | One agent/developer |
-| Standard | Lead + builder |
-| Reviewed | Lead + builder + reviewer |
-| Specialized | Lead + developer + QA + reviewer |
-| Extended | Specialists justified by the work |
+AGENTS §2 defines four persistent model families: Executive & Management (user-selected lead), Intelligence & Thinking (DeepSeek V4.1 Flash 1214 High via OpenCode Go), Execution & Production (same DeepSeek default), Quality, Assurance & Governance (Claude Opus 5.5 Medium via the owner's authorized subscription). Choose only useful roles; these defaults persist until owner override, not repeated model selection. No automatic substitutions or paid overflow.
 
-Roles may be combined or sequential; no mandatory agent count, vendor/model, controller or reasoning effort. **Configuration B (Premium Lead + Execution Worker)** is an optional project choice within these modes. It requires a separate authorized worker to perform a bounded assignment. The Lead owns design, integration and critical verification.
-
-Agree on actions, limits and stop conditions in the work contract (PROJECT §6). No extra spend by default. Follow AGENTS §§1–3, 6 for routing, authority, provider, trust and workspace boundaries; a worktree is not a sandbox.
+An execution worker must actually edit/run work within authorized technical boundaries; text-only proposals are advisory. Use role-appropriate native tools and safe writer ownership; keep lead integration and independent assurance evidence. When supported and useful, use actual role delegation rather than routine lead execution. No required controller, team size or new service. See AGENTS §§1–3, 6–7.
 
 ## Continuity, runtime and verification
 
@@ -105,9 +97,9 @@ Before proceeding:
 1. Inspect the repository and read README.md, PROJECT.md, AGENTS.md.
 2. Use PROJECT.md as the engineering source of truth and AGENTS.md as working rules.
 3. Identify current lifecycle stage, verified baseline/checkpoint, accepted scope, unresolved gates and next action.
-4. Confirm work contract, authority and applicable boundaries; surface conflicts.
-5. Choose smallest sufficient execution mode; follow Git preflight/branch rules where relevant.
-6. Continue from actual project state without inventing missing context or rerun evidence.
+4. Reuse the approved work contract, defaults and applicable boundaries; reconcile actual material conflicts. Ask only for missing decisions.
+5. Choose the smallest useful team; delegate actual execution within scoped permissions and Git rules.
+6. Complete eligible approved work continuously, preserving evidence, until a material stop or the final review. Do not invent missing context or rerun evidence.
 ```
 
 ## What changed in v0.4
@@ -123,6 +115,10 @@ Adds adaptive execution/work contracts, Git/workspace and provider governance, c
 ## What changed in v0.6
 
 The work contract now covers resource limits and authorized actions. Handoffs link decisions to evidence, and verification rules cover risk-based review, corrections and retries. Configuration B is optional. Its technical qualification and matched experiments remain deferred; the kit grants no permission to run a worker.
+
+## What changed in v0.7
+
+Persistent role-family defaults, execution-first native delegation, scope-level authorization, continuous WPs, exception-based owner involvement, reusable qualification and scope-specific corporate IT confirmation. Existing projects require authorized adoption. See [release notes](docs/V0.7-RELEASE.md) and [candidate evidence](docs/V0.7-CANDIDATE.md); runtime behavior and savings are not generally certified.
 
 ## Pilot rule
 

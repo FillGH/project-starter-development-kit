@@ -1,6 +1,6 @@
 # Project Definition
 
-> **Project Starter Development Kit template revision: v0.6 (Core Framework).** The owner approved the framework guidance separately from experimental qualification. Project-specific security and acceptance gates still apply. See the v0.6 release notes for limits.
+> **Project Starter Development Kit template revision: v0.7 (Core Framework).** Apply AGENTS.md autonomous execution rules within the owner-approved envelope. Project-specific controls and acceptance still apply; see release notes for qualification limits.
 > This file is the **engineering source of truth** for the project.  
 > Keep it concise. Add detail only when it improves decisions, implementation, verification, or operation.
 
@@ -43,7 +43,7 @@ Before costly architecture/integration decisions, resolve material target contex
 - [Constraint 1]
 - [Constraint 2]
 
-**Material authority and trust constraints — when applicable:** specify approved data classes/destinations, AI provider and exact model/variant or explicitly authorized alternatives, tool/skill/plugin/MCP and agent permissions, required enforcement, and relevant versions/configuration. Record unknowns and restrictions before protected processing; no provider or permission substitution by inference. Reference policy/approved records; do not copy credentials or sensitive material here.
+**Material authority and trust constraints — when applicable:** specify approved data classes/destinations, AI provider and exact model/variant or explicitly authorized alternatives, tool/skill/plugin/MCP and agent permissions, required enforcement, and relevant versions/configuration. Record unknowns and restrictions before protected processing; no provider or permission substitution by inference. Reference the persistent defaults in AGENTS §2 and only project-specific overrides/actual bindings; record corporate IT scope confirmation once when provided, without redundant reconfirmation. Reference policy/approved records; do not copy credentials or sensitive material here.
 
 **Execution boundary — when material:** reference the selected runner/profile, approved scope and data, runtime/dependency/configuration identity, required capability and denial evidence, preflight/requalification triggers, approved evidence transfer and known limitations/residual-risk decision. Use existing records; no runner manifest required for ordinary low-risk work.
 
@@ -67,12 +67,12 @@ State assumptions explicitly. Unknowns that could materially change the design s
 
 Do not move an out-of-scope item into the current baseline without an explicit decision.
 
-**Resource-aware work contract — use the prompt or existing records, no extra file.** Record or reference the following as applicable. The owner can sign off once on a bundle of work packages:
+**Resource-aware work contract — use the prompt or existing records, no extra file.** Record or reference the following as applicable. The owner can authorize the whole development scope once. Work packages are planning/checkpoint units, not repeated owner gates unless explicitly designated:
 
 - **Work:** goal, accepted base, work packages, scope/exclusions, constraints, acceptance criteria and required verification.
-- **Authority:** allowed actions (including specific Git and integration steps), autonomous decisions, mode, role limits and ownership; reference §4 for provider, model, variant, fallback, data and workspace boundaries.
+- **Authority:** allowed actions (including local commit, remote push, CI and integration where authorized), autonomous decisions, necessary role capabilities and writer ownership; reference §4 and AGENTS §2 for defaults, binding, overrides, fallback, data and workspace boundaries. Delegate substantive execution with working tools wherever appropriate.
 - **Resources:** time, usage, concurrency and spend limits, available measurements and approved response to low allowance. Default: no extra spend.
-- **Stops:** identify mandatory gates and when to pause for a decision (e.g. scope expansion, missing controls or exhausted budget). Resolve material uncertainty before affected work. See AGENTS §§1–3, 6.
+- **Stops:** identify prohibited actions, mandatory gates and material decisions requiring owner involvement. Continue eligible work, including later WPs, independently of blocked work where safe; stop the affected action at its boundary. No repeat authorization for already authorized tasks; no accepted-branch merge/release/deploy by inference. See AGENTS §§1–3, 6.
 
 ## 7. Solution / Design
 

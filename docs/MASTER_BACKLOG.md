@@ -44,6 +44,48 @@ SK-BL-009 refinement: Owner-configurable Model Allocation. ORC simulation owner-
 
 Final Lean Consolidation scope: synchronize BL-009 refinement, record shared defaults, verify documentation and GitHub readback. No core edits, v0.7, infrastructure, experiments, migration, merge, release or deployment. Close this administrative round after verification; future work uses v0.6 with applicable gates.
 
+## V0.7 development candidate — owner direction, 2026-12-22
+
+The owner authorized implementation on `dev/v0.7`, commit/push and draft PR, with no merge, tag, release, migration or added spend. Current scope: refine the three framework templates and candidate notes; applied defaults supersede the 2026-12-21 operating preference for V0.7 only. V0.6 remains the accepted framework. The following stable candidate IDs preserve the earlier SK-BL-008/009 intake and all historical dispositions; see [candidate scope, verification and runtime qualification](V0.7-CANDIDATE.md).
+
+| ID | Scope | Priority | Candidate disposition |
+|---|---|---|---|
+| V07-01 | Four-family persistent model defaults (refines SK-BL-009) | P0 | Guidance implemented; binding not qualified |
+| V07-02 | Dynamic role organization (refines SK-BL-008) | P0 | Guidance implemented; behavior not tested |
+| V07-03 | Actual worker edits and execution; scoped tools and writer ownership | P0 | Guidance implemented; native execution NOT TESTED |
+| V07-04 | Autonomous continuous approved WPs | P0 | Guidance implemented; behavior NOT TESTED |
+| V07-05 | Exception-based owner decisions and authority reconciliation | P0 | Guidance implemented; behavior NOT TESTED |
+| V07-06 | Standing corporate IT scope confirmation, actual security controls | P0 | Guidance implemented; target controls NOT TESTED |
+| V07-07 | Reuse qualifying evidence; no repeated model selection/approval | P1 | Guidance implemented; behavior NOT TESTED |
+| V07-08 | Resume and checkpoint continuity | P1 | Guidance implemented; behavior NOT TESTED |
+| V07-09 | Observable per-agent effort and usage | P2 | Guidance implemented; comparative measurement NOT TESTED |
+
+The selected DeepSeek build is **1214**, High, not 1412. Management model remains owner-selected; quality/assurance defaults to Opus 5.5 Medium; intelligence and execution default to DeepSeek via OpenCode Go. No runtime aliases are silently substituted. A later explicit owner decision changes defaults, not model research every WP.
+
+No historical FAIL, BLOCKED, NOT TESTED, original AC, experimental scope or residual risk is waived. D13 and G1–G10 remain deferred. Real worker execution must be demonstrated in the actual native environment before operational qualification. Framework candidate acceptance is distinct from runtime adoption.
+
+### V0.7 qualification reconciliation — 2026-12-22
+
+The previous candidate dispositions above are retained as the original static checkpoint. The owner agreed to separate framework acceptance and runtime qualification after two reported synthetic OpenCode trials on `adbebd12abf219c7cb8f831848eb1f77509b80bb`. Current status: static framework ready for acceptance review; full behavioral qualification PARTIAL; native synthetic delegation PASS within scope; real execution requiring containment BLOCKED (OS-level qualification NOT TESTED). See [qualification record and limits](V0.7-CANDIDATE.md#owner-reported-native-qualification-and-lean-closure--2026-12-22). 
+
+| ID | Current reported evidence / remaining gap |
+|---|---|
+| V07-01 | Limited PASS for observed bindings and invalid-model no-route; no independent provider attestation, quota/outage/auth negative cases NOT TESTED |
+| V07-02 | Observed specialized team; general team sufficiency NOT TESTED |
+| V07-03 | Synthetic source edits/tests PASS; independent source/evidence review scope limited; OS containment BLOCKED for affected use |
+| V07-04 | Two WPs with zero intervening owner approvals PASS; seeded FAIL-across-correction NOT TESTED |
+| V07-05 | Lead-designated blocked-item continuation observed; independent blocker discovery, prohibited-action and new decision reconciliation not fully tested |
+| V07-06 | Guidance implemented; corporate target-specific authorization/controls NOT TESTED; no real data used or authorized by pilot |
+| V07-07 | Limited PASS on manually detected profile drift and deny/restore; automatic detection and contemporaneous evidence gaps remain |
+| V07-08 | Limited PASS on same-session interrupt/resume; service restart/compaction NOT TESTED |
+| V07-09 | Observable contribution/intervention and limited telemetry; real costs and per-agent allowance UNKNOWN; comparison NOT TESTED |
+
+No repeated blanket experiment, additional infrastructure or release implied. Reconcile actual profile and necessary controls on the next relevant authorized workload; preserve all original AC and unresolved evidence. Formal Owner Acceptance, merge/tag/release, production and migration remain separate decisions. No raw logs or private/local paths in this public register.
+
+### V0.7 Final Acceptance and Formal Release authorization — 2026-12-22
+
+Owner accepted the V0.7 Core Framework under recorded Qualification Limits and authorized merge/tag/formal publication. Framework guidance V07-01–09 accepted as implemented; this does not qualify all behavior or close remaining runtime controls. All reported synthetic PASS limits, PARTIAL, BLOCKED, NOT TESTED, UNKNOWN, historical failures and original acceptance criteria remain intact. See [release notes](V0.7-RELEASE.md). Publication is a separate observable GitHub outcome, not inferred from this record. No migration or production execution approval. Future qualification is scoped to relevant authorized workloads and verified runtime boundaries; no blanket repeat experiment.
+
 ## Historical V0.5 intake snapshot (unchanged)
 
 ## Register
