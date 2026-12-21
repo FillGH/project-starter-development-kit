@@ -44,6 +44,26 @@ SK-BL-009 refinement: Owner-configurable Model Allocation. ORC simulation owner-
 
 Final Lean Consolidation scope: synchronize BL-009 refinement, record shared defaults, verify documentation and GitHub readback. No core edits, v0.7, infrastructure, experiments, migration, merge, release or deployment. Close this administrative round after verification; future work uses v0.6 with applicable gates.
 
+## V0.7 development candidate — owner direction, 2026-12-22
+
+The owner authorized implementation on `dev/v0.7`, commit/push and draft PR, with no merge, tag, release, migration or added spend. Current scope: refine the three framework templates and candidate notes; applied defaults supersede the 2026-12-21 operating preference for V0.7 only. V0.6 remains the accepted framework. The following stable candidate IDs preserve the earlier SK-BL-008/009 intake and all historical dispositions; see [candidate scope, verification and runtime qualification](V0.7-CANDIDATE.md).
+
+| ID | Scope | Priority | Candidate disposition |
+|---|---|---|---|
+| V07-01 | Four-family persistent model defaults (refines SK-BL-009) | P0 | Guidance implemented; binding not qualified |
+| V07-02 | Dynamic role organization (refines SK-BL-008) | P0 | Guidance implemented; behavior not tested |
+| V07-03 | Actual worker edits and execution; scoped tools and writer ownership | P0 | Guidance implemented; native execution NOT TESTED |
+| V07-04 | Autonomous continuous approved WPs | P0 | Guidance implemented; behavior NOT TESTED |
+| V07-05 | Exception-based owner decisions and authority reconciliation | P0 | Guidance implemented; behavior NOT TESTED |
+| V07-06 | Standing corporate IT scope confirmation, actual security controls | P0 | Guidance implemented; target controls NOT TESTED |
+| V07-07 | Reuse qualifying evidence; no repeated model selection/approval | P1 | Guidance implemented; behavior NOT TESTED |
+| V07-08 | Resume and checkpoint continuity | P1 | Guidance implemented; behavior NOT TESTED |
+| V07-09 | Observable per-agent effort and usage | P2 | Guidance implemented; comparative measurement NOT TESTED |
+
+The selected DeepSeek build is **1214**, High, not 1412. Management model remains owner-selected; quality/assurance defaults to Opus 5.5 Medium; intelligence and execution default to DeepSeek via OpenCode Go. No runtime aliases are silently substituted. A later explicit owner decision changes defaults, not model research every WP.
+
+No historical FAIL, BLOCKED, NOT TESTED, original AC, experimental scope or residual risk is waived. D13 and G1–G10 remain deferred. Real worker execution must be demonstrated in the actual native environment before operational qualification. Framework candidate acceptance is distinct from runtime adoption.
+
 ## Historical V0.5 intake snapshot (unchanged)
 
 ## Register
