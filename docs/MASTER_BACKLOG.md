@@ -1,4 +1,9 @@
 # Project Starter Development Kit — Master Backlog V0.5
+
+> **Current reference — navigation only.** The V0.5 title and dated register metadata are historical. For released framework status and qualification limits, start with [V0.7 release notes](V0.7-RELEASE.md) and [candidate evidence — Final owner decision](V0.7-CANDIDATE.md).
+> Earlier statuses and authorizations remain recorded for their original scope and date; later applicable decisions supersede only that scope.
+> For the approved project's version and scope-level Work Contract, see [PROJECT §6](../PROJECT.md) and [AGENTS §§1, 6](../AGENTS.md). This reference does not authorize implementation, remote writes, migration or release.
+
 > Register revision 0.2 | 2026-12-19 | Backlog only; V0.4 remains the accepted pilot baseline (main at 2ceab5bb4e171f65d71f34d4c0bc82a7e6e2d882 before this record).
 > Register consolidated from revision 0.1 and owner-approved intake of generalized lab/pilot lessons; not a claim of complete historical research consolidation. All items remain PROPOSED; priorities and work-package allocation remain candidates. No product-specific source, operational data or security incident details are included. GitHub is authoritative for synchronized entries; unsynchronized ideas remain pending. Intake/refinement is not implementation, merge, release, deployment or repository settings authorization. Existing projects are not migrated by this document.
 ## Current status — post-v0.6 reconciliation (2026-12-20)
