@@ -2,7 +2,7 @@
 
 A lean starting point for engineering and software projects. Define the intended outcome, give AI room to exercise judgment, and deliver a tested, maintainable result without unnecessary process.
 
-> V1.0 development candidate. Use for an explicitly authorized pilot or review; formal release and the default launcher change remain separate decisions.
+> NEXUS V1.0 — formally released for new projects on 24 December 2026 under owner-approved qualification limits. Existing projects retain their adopted version unless migration is separately authorized.
 
 ## Start a project
 
@@ -18,6 +18,13 @@ Document the actual project's purpose, version or tested candidate identity, set
 ## Shared knowledge
 
 When a project is initialized by a launcher or other authorized configuration, use its configured NEXUS Knowledge repository and applicable revision. Retrieve relevant Wiki topics and, for applications or web apps, consult Visual DNA. Contribute reusable, evidence-supported lessons under the knowledge repository's rules and authorized data, access and Git scope. Do not expose credentials or private knowledge in a public project. If the knowledge repository is not configured or accessible, continue independent work where appropriate and report material limitations.
+
+## Release qualification
+
+- Accepted working-rule baseline: [WP-03 candidate b8349ee](https://github.com/FillGH/project-starter-development-kit/tree/b8349ee936e8444a92dcdf20a93a2c384cfd97d5). Release packaging changes this README only; AGENTS.md and BACKLOG.md are unchanged.
+- Integrated local-only synthetic pilot: kickoff generated from the structured Launcher candidate, exact template blobs, relevant Wiki and Visual DNA consulted, development branch, maintenance guidance and a Markdown backlog. 22/22 local checks passed (14 calculation/validation tests; 8 JavaScript DOM-harness and static checks).
+- **NOT TESTED:** actual browser rendering, target browser interaction and device UAT (browser executable unavailable); live interactive Launcher and clipboard/reset behavior in a separate chat; OpenCode agent runtime, substantive worker execution, OS-level containment, production/real-data operation and comparative speed or cost. These limitations were explicitly accepted for this framework release, not converted to passes. Historical qualification limitations remain in effect where relevant.
+- Use the framework according to actual project authority, verified capabilities and risk-proportionate controls. Release is not a production/security certification, a grant of new access or spend, or permission to migrate existing projects.
 
 ## Previous versions
 
