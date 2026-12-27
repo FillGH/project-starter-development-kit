@@ -1,8 +1,8 @@
-# Project Starter Development Kit — NEXUS V1.0
+# Project Starter Development Kit — NEXUS V1.1
 
 A lean starting point for engineering and software projects. Define the intended outcome, give AI room to exercise judgment, and deliver a tested, maintainable result without unnecessary process.
 
-> NEXUS V1.0 — formally released for new projects on 24 December 2026 under owner-approved qualification limits. Existing projects retain their adopted version unless migration is separately authorized.
+> **Development candidate for review.** V1.1 has not been piloted or released. [V1.0](https://github.com/FillGH/project-starter-development-kit/tree/c3278e0dd4759283950a34a4feb733929ad0884a) remains the released default. Existing projects retain their adopted version.
 
 ## Start a project
 
@@ -11,17 +11,27 @@ A lean starting point for engineering and software projects. Define the intended
 3. Develop on an appropriate development branch. When using OpenCode for project development, use a Team Lead and at least one Worker doing substantive execution. Test the integrated outcome and correct relevant defects.
 4. Tailor this README to the actual project and maintain the canonical Markdown [BACKLOG.md](BACKLOG.md). Add other files, including PROJECT.md, only when they improve the outcome or maintainability.
 
+Record essential user workflows and data meanings wherever project decisions already live. For a redesign, exercise these workflows in the integrated product. A separate Product DNA file is optional.
+
+Prefer authorized direct worker execution. If constrained, identify the worker's concrete contribution, who integrated and ran it, and the remaining limitation. Advice alone is insufficient.
+
 ## Deliver and maintain
 
 Document the actual project's purpose, version or tested candidate identity, setup, configuration, usage, maintenance, troubleshooting and update/testing guidance in its README or linked documents. Cover data recovery and operational risks where relevant. Keep material decisions and requirements in the simplest appropriate authoritative record.
+
+For persistent data, check supported upgrades preserve identity, relationships and meaning. Verify recovery proportionate to the risk. Where practical, retain the tested artifact through acceptance and deployment, verify its identity and check important instructions from the recipient's starting point.
 
 ## Shared knowledge
 
 When a project is initialized by a launcher or other authorized configuration, use its configured NEXUS Knowledge repository and applicable revision. Retrieve relevant Wiki topics and, for applications or web apps, consult Visual DNA. Contribute reusable, evidence-supported lessons under the knowledge repository's rules and authorized data, access and Git scope. Do not expose credentials or private knowledge in a public project. If the knowledge repository is not configured or accessible, continue independent work where appropriate and report material limitations.
 
-## Release qualification
+## Candidate qualification
 
-- Accepted working-rule baseline: [WP-03 candidate b8349ee](https://github.com/FillGH/project-starter-development-kit/tree/b8349ee936e8444a92dcdf20a93a2c384cfd97d5). Release packaging changes this README only; AGENTS.md and BACKLOG.md are unchanged.
+V1.1 runtime qualification is pending. Candidate review grants no authority to run a pilot, merge, deploy or migrate a project.
+
+## V1.0 release qualification (historical)
+
+- Accepted working-rule baseline: [WP-03 candidate b8349ee](https://github.com/FillGH/project-starter-development-kit/tree/b8349ee936e8444a92dcdf20a93a2c384cfd97d5). Release packaging changes the V1.0 README only; AGENTS.md and BACKLOG.md are unchanged.
 - Integrated local-only synthetic pilot: kickoff generated from the structured Launcher candidate, exact template blobs, relevant Wiki and Visual DNA consulted, development branch, maintenance guidance and a Markdown backlog. 22/22 local checks passed (14 calculation/validation tests; 8 JavaScript DOM-harness and static checks).
 - **NOT TESTED:** actual browser rendering, target browser interaction and device UAT (browser executable unavailable); live interactive Launcher and clipboard/reset behavior in a separate chat; OpenCode agent runtime, substantive worker execution, OS-level containment, production/real-data operation and comparative speed or cost. These limitations were explicitly accepted for this framework release, not converted to passes. Historical qualification limitations remain in effect where relevant.
 - Use the framework according to actual project authority, verified capabilities and risk-proportionate controls. Release is not a production/security certification, a grant of new access or spend, or permission to migrate existing projects.
