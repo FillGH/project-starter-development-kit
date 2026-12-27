@@ -2,7 +2,7 @@
 
 A lean starting point for engineering and software projects. Define the intended outcome, give AI room to exercise judgment, and deliver a tested, maintainable result without unnecessary process.
 
-> **Development candidate for review.** V1.1 has not been piloted or released. [V1.0](https://github.com/FillGH/project-starter-development-kit/tree/c3278e0dd4759283950a34a4feb733929ad0884a) remains the released default. Existing projects retain their adopted version.
+> **NEXUS V1.1 · Released 27 December 2026.** The default for new projects is V1.1 with Project Launcher Revision 4. Existing projects keep their adopted framework and approvals. [V1.0 release](https://github.com/FillGH/project-starter-development-kit/tree/c3278e0dd4759283950a34a4feb733929ad0884a)
 
 ## Start a project
 
@@ -25,9 +25,14 @@ For persistent data, check supported upgrades preserve identity, relationships a
 
 When a project is initialized by a launcher or other authorized configuration, use its configured NEXUS Knowledge repository and applicable revision. Retrieve relevant Wiki topics and, for applications or web apps, consult Visual DNA. Contribute reusable, evidence-supported lessons under the knowledge repository's rules and authorized data, access and Git scope. Do not expose credentials or private knowledge in a public project. If the knowledge repository is not configured or accessible, continue independent work where appropriate and report material limitations.
 
-## Candidate qualification
+## V1.1 release qualification
 
-V1.1 runtime qualification is pending. Candidate review grants no authority to run a pilot, merge, deploy or migrate a project.
+The owner approved release on 27 December 2026 with Q01 and Q15 remaining partial. The [tested Starter Kit](https://github.com/FillGH/project-starter-development-kit/tree/2201d89db9dc6ebe4eea5434428887b821731044) was integrated in [PR #10](https://github.com/FillGH/project-starter-development-kit/pull/10). Release packaging updates only this README. The working rules and backlog match the tested revision.
+
+- **WP-06** — 14 PASS, 2 PARTIAL, 0 FAIL in the synthetic Equipment Maintenance Log pilot with Launcher Revision 3. Evidence included native OpenCode worker execution, Lead integration, 9/9 automated checks and a Chrome workflow. Q08 exercised policy decisions. Q11 used a local mock knowledge index.
+- **Q01 · PARTIAL** — WP-06A added owner-observed interactive evidence for Prototype B and focused Revision 4 examples covering a new utility and an existing framework. The complete interaction matrix was not repeated on the released master. Native submission and clipboard behavior depend on the host. Use structured input or conversational intake when needed.
+- **Q15 · PARTIAL** — the pilot used a dedicated workspace and shared worktree. Denied actions and OS containment were not demonstrated sufficiently. Verify effective isolation independently before running untrusted work near secrets, real data or live systems.
+- Qualification covers the tested scenarios. It does not certify production readiness, accessibility, every device, or comparative speed and cost. A kickoff alone grants no additional project access, spend or deployment authority.
 
 ## V1.0 release qualification (historical)
 
