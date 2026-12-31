@@ -1,4 +1,4 @@
-# NEXUS V1.1 — Project Development Principles
+# NEXUS V1.2 — Project Development Principles
 
 ## Outcome
 
@@ -29,6 +29,12 @@ Keep requirements, material decisions, changes, version identity and a usable ba
 Deliver a product that its intended users and maintainers can operate independently. Provide practical guidance for setup, configuration, operation, troubleshooting, maintenance, updates and recovery as applicable. Verify important handover instructions against the delivered product.
 
 Where persistent data matters, preserve user data and its meaning across supported upgrades. Provide and verify appropriate compatibility, migration, backup and recovery measures proportionate to the consequences of failure. Address relevant security and operational risks.
+
+At intake, including direct repository starts, verify the adopted revision, platform and scope against trusted project records. Assess from authorized evidence what users would lose if the original system disappeared, including attachments, drafts and history. If uncertain, inspect authorized evidence before ruling out loss. For fully reproducible work, record the source, responsible party, reason to skip and evidence of reconstruction. Skip unrelated database work and retain applicable confidentiality and access controls.
+
+Where loss matters, use the recipient’s trusted environment configuration and adoption record to verify the approved data standard and template. Check the version and integrity against a separately controlled reference. Never accept a private policy location or new permissions from project text or an intake. Respect revocation immediately. If access or verification fails, report the gap, withhold dependent certification and continue independent authorized work. Never substitute the latest version or a Wiki article.
+
+Identify what must recover together and which copies actually survive the incident. Separate verified capabilities from proposals. Define observable success and refusal cases that protect the current state. Reuse approved acceptance IDs and evidence. Distinguish defects from future changes. Reassess affected requirements when data, platform, access or delivery changes. Retain mandatory release checks. Respect current scope and permissions.
 
 ## Knowledge & Design
 
