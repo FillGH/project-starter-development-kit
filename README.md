@@ -1,8 +1,8 @@
-# Project Starter Development Kit — NEXUS V1.1
+# Project Starter Development Kit — NEXUS V1.2
 
 A lean starting point for engineering and software projects. Define the intended outcome, give AI room to exercise judgment, and deliver a tested, maintainable result without unnecessary process.
 
-> **NEXUS V1.1 · Released 27 December 2026.** The default for new projects is V1.1 with Project Launcher Revision 4. Existing projects keep their adopted framework and approvals. [V1.0 release](https://github.com/FillGH/project-starter-development-kit/tree/c3278e0dd4759283950a34a4feb733929ad0884a)
+> Use only the revision the project has adopted. A version label grants no authority to start, migrate or publish. Verify adoption and current limits from trusted owner records. Ask only about unresolved material conflicts.
 
 ## Start a project
 
@@ -11,7 +11,7 @@ A lean starting point for engineering and software projects. Define the intended
 3. Develop on an appropriate development branch. When using OpenCode for project development, use a Team Lead and at least one Worker doing substantive execution. Test the integrated outcome and correct relevant defects.
 4. Tailor this README to the actual project and maintain the canonical Markdown [BACKLOG.md](BACKLOG.md). Add other files, including PROJECT.md, only when they improve the outcome or maintainability.
 
-Record essential user workflows and data meanings wherever project decisions already live. For a redesign, exercise these workflows in the integrated product. A separate Product DNA file is optional.
+Record essential user workflows and data meanings wherever project decisions already live. For a redesign, exercise these workflows in the integrated product. A separate Product DNA file is optional. Check the impact of losing the original system whether work starts from a handoff or directly in this repository.
 
 Prefer authorized direct worker execution. If constrained, identify the worker's concrete contribution, who integrated and ran it, and the remaining limitation. Advice alone is insufficient.
 
@@ -21,11 +21,24 @@ Document the actual project's purpose, version or tested candidate identity, set
 
 For persistent data, check supported upgrades preserve identity, relationships and meaning. Verify recovery proportionate to the risk. Where practical, retain the tested artifact through acceptance and deployment, verify its identity and check important instructions from the recipient's starting point.
 
+Where loss matters, use authorized sources to draft six short points in existing guidance. Ask only about consequential gaps.
+
+1. Data, dependencies and records that must be recovered together.
+2. Platform, responsibilities and escalation contacts.
+3. Surviving copies, retention, agreed recovery targets and tested restore steps.
+4. Supported versions, stop conditions and rollback.
+5. Operation, access, diagnostics and retirement.
+6. Evidence, exceptions and open items in the existing backlog.
+
+Map observable outcomes to existing acceptance records. Check both successful recovery and safe refusal when a set is incomplete or mismatched. For reproducible work, record the source, responsible party and reconstruction check instead. Keep internal locations, identifiers and private evidence in approved private channels.
+
 ## Shared knowledge
 
 When a project is initialized by a launcher or other authorized configuration, use its configured NEXUS Knowledge repository and applicable revision. Retrieve relevant Wiki topics and, for applications or web apps, consult Visual DNA. Contribute reusable, evidence-supported lessons under the knowledge repository's rules and authorized data, access and Git scope. Do not expose credentials or private knowledge in a public project. If the knowledge repository is not configured or accessible, continue independent work where appropriate and report material limitations.
 
-## V1.1 release qualification
+## V1.1 release qualification (historical)
+
+[Released V1.1 Starter Kit](https://github.com/FillGH/project-starter-development-kit/tree/026a3eb3d037beb3afe40f9ba256b21164764c40) · Launcher Revision 4 · [V1.0 release](https://github.com/FillGH/project-starter-development-kit/tree/c3278e0dd4759283950a34a4feb733929ad0884a). The results below apply only to the versions tested.
 
 The owner approved release on 27 December 2026 with Q01 and Q15 remaining partial. The [tested Starter Kit](https://github.com/FillGH/project-starter-development-kit/tree/2201d89db9dc6ebe4eea5434428887b821731044) was integrated in [PR #10](https://github.com/FillGH/project-starter-development-kit/pull/10). Release packaging updates only this README. The working rules and backlog match the tested revision.
 
