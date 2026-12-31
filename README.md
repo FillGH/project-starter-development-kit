@@ -36,6 +36,16 @@ Map observable outcomes to existing acceptance records. Check both successful re
 
 When a project is initialized by a launcher or other authorized configuration, use its configured NEXUS Knowledge repository and applicable revision. Retrieve relevant Wiki topics and, for applications or web apps, consult Visual DNA. Contribute reusable, evidence-supported lessons under the knowledge repository's rules and authorized data, access and Git scope. Do not expose credentials or private knowledge in a public project. If the knowledge repository is not configured or accessible, continue independent work where appropriate and report material limitations.
 
+## V1.2 release qualification
+
+On 31 December 2026 the owner approved NEXUS V1.2 with Project Launcher Revision 5 as the default for newly authorized projects. Existing projects keep their adopted revisions. Launcher activation must be verified separately on each host.
+
+The [qualified Starter](https://github.com/FillGH/project-starter-development-kit/tree/4780ef6728adc2c00a9392a6f060219e8af111a2) was integrated in [PR #12](https://github.com/FillGH/project-starter-development-kit/pull/12) with an identical tree. Release packaging changes only this README.
+
+All 12 framework regression cases passed within the tested scope. Two fresh Windows Desktop sessions independently verified the adopted references and reached equivalent recovery criteria from a handoff and a direct repository start. This does not certify other hosts, worker isolation, product recovery or production readiness.
+
+Reset passed. The owner accepted a qualification limit for edits during a pending response, duplicate submissions, late replies and stale authority. These interactions remain untested.
+
 ## V1.1 release qualification (historical)
 
 [Released V1.1 Starter Kit](https://github.com/FillGH/project-starter-development-kit/tree/026a3eb3d037beb3afe40f9ba256b21164764c40) · Launcher Revision 4 · [V1.0 release](https://github.com/FillGH/project-starter-development-kit/tree/c3278e0dd4759283950a34a4feb733929ad0884a). The results below apply only to the versions tested.
